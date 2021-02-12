@@ -1,0 +1,1 @@
+Semantic Arts ontologists meet on the second and fourth Thursdays of each month to review pull requests and triage issues. Details are in the [Change and Release Management](/docs/ChangeAndReleaseManagement.md) document in the repository.

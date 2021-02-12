@@ -1,4 +1,4 @@
-Attending: 
+**Attending:** 
 
 # Agenda and Notes
 

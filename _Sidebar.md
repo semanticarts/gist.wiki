@@ -1,1 +1,1 @@
-[gist Issue Review](/files/Home)
+[gist Issue Review](https://github.com/semanticarts/gist/wiki/gist-Issue-Review-Meetings)

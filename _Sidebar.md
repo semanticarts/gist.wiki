@@ -1,1 +1,0 @@
-[gist Issue Review Meetings](https://github.com/semanticarts/gist/wiki/gist-Issue-Review-Meetings)

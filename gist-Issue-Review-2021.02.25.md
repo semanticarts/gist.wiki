@@ -1,6 +1,6 @@
 # Agenda and Notes
 
-* **Attending:** Rebecca, Boris, Dan, Peter, Michael, Meika, Dalia, Jamie, Mark
+* **Attending:** [Rebecca](https://github.com/rjyounes), [Boris](https://github.com/sa-bpelakh), [Dan](https://github.com/DanCarey404), [Peter](https://github.com/pwin), [Michael](https://github.com/uscholdm), [Meika](https://github.com/ungricht), [Dalia](https://github.com/daliadahleh), [Jamie](https://github.com/Jamie-SA), [Mark](https://github.com/marksem)
 
 * **Review action items from previous meeting**
     * None.

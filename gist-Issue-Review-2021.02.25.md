@@ -5,7 +5,7 @@
 * **Review action items from previous meeting**
     * None.
 
-* **Discussion topics (reverse chronological - add new topics to bottom of list)**
+* **Discussion topics**
     * Release this month? 
 	    * We will have a [minor release (9.6.0)](https://github.com/semanticarts/gist/projects/17) at the end of February, and a [major release (10.0.0)](https://github.com/semanticarts/gist/projects/18#card-55699485) at the end of March. The major release will include all [issues currently slated for the next major release](https://github.com/semanticarts/gist/labels/status%3A%20deferred%20for%20major%20release) and others.
     * Difficulty of editing wiki directly in Markdown

@@ -36,7 +36,7 @@
  * [Issue #436 - altLabel formats](https://github.com/semanticarts/gist/issues/432). Closed, will not fix.
 
 # New Action Items
-* Review [issue #102 - Problems with `gist:Room`](https://github.com/semanticarts/gist/issues/102), since slated for a major release.
+* Review [issue #102 - Problems with `gist:Room`](https://github.com/semanticarts/gist/issues/102), slated for 10.0.0 release.
 
 # Next Meeting
-Thursday, March 11, 2021 11am ET 
+Thursday, March 11, 2021 11:00am ET 

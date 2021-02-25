@@ -1,6 +1,6 @@
 # Agenda and Notes
 
-* **Attending:** Rebecca, Boris, Dan, Peter, Michael, Meika, Dalia, Jamie
+* **Attending:** Rebecca, Boris, Dan, Peter, Michael, Meika, Dalia, Jamie, Mark
 
 * **Review action items from previous meeting**
     * None.

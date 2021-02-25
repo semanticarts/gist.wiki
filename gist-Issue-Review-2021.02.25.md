@@ -1,17 +1,21 @@
-**Attending:** 
-
 # Agenda and Notes
+
+* **Attending:** Rebecca, Boris, Dan, Peter, Michael, Meika, Dalia, Jamie
 
 * **Review action items from previous meeting**
     * None.
 
 * **Discussion topics (reverse chronological - add new topics to bottom of list)**
-    * Usefulness of this wiki - it's a pain to edit in Markdown.
-    * Release this month?
+    * Release this month? 
+	    * We will have a [minor release (9.6.0)](https://github.com/semanticarts/gist/projects/17) at the end of February, and a [major release (10.0.0)](https://github.com/semanticarts/gist/projects/18#card-55699485) at the end of March. The major release will include all [issues currently slated for the next major release](https://github.com/semanticarts/gist/labels/status%3A%20deferred%20for%20major%20release) and others.
+    * Difficulty of editing wiki directly in Markdown
+	    * Boris: Use [StackEdit](https://stackedit.io/), an online service that provides a preview in realtime
+	    * Peter: Install Typora, has preview
+	    * Rebecca: VisualCode also has preview 
 
 * **Review issues**
 
-    * [Issue #126: networkConnection](https://github.com/semanticarts/gist/issues/126)
+    * [Issue #126: `networkConnection`](https://github.com/semanticarts/gist/issues/126)
     * [Open pull requests](https://github.com/semanticarts/gist/pulls)
     * [Issues with implementation specified but unassigned](https://github.com/semanticarts/gist/issues?q=is%3Aissue+is%3Aopen+label%3A%22status%3A+implementation+specified%22+no%3Aassignee)
     * [Issues that are in review and assigned for further investigation](https://github.com/semanticarts/gist/issues?q=is%3Aopen+label%3A%22status%3A+in+review%22+assignee%3A*)
@@ -21,13 +25,18 @@
 # PRs and Issues Discussed
 
 ## Pull Requests
- 
+* [PR #430 - Style guide update for new labeling conventions](https://github.com/semanticarts/gist/pull/430). To be included in 9.6.0.
+*  [PR #404 - Refactor of `giver`, `getter`, and `hasParty`](https://github.com/semanticarts/gist/pull/404). To be included in 9.6.0.
+* [PR #429 - Add property `gist:description`](https://github.com/semanticarts/gist/pull/429). To be included in 9.6.0.
 
 ## Issues
- 
+ * [Issue #126 - Add semantics to `NetworkConnection`](https://github.com/semanticarts/gist/issues/126). Implementation specified, to be included in release 10.0.0.
+ * [Issue #136 - Invalid restrictions on `gist:Person`](https://github.com/semanticarts/gist/issues/136). Implementation specified, to be included in release 10.0.0.
+ * [Issue #112 - Semantic issues with `OrdinalCollection` and `OrdinalMember`](https://github.com/semanticarts/gist/issues/112). Dalia to bring implementation proposal to next gist review session (March 11) and plan to include in 10.0.0.
+ * [Issue #436 - altLabel formats](https://github.com/semanticarts/gist/issues/432). Closed, will not fix.
 
 # New Action Items
- 
+None.
 
 # Next Meeting
 Thursday, March 11, 2021 11am ET 

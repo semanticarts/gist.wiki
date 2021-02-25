@@ -22,7 +22,7 @@
     * [Issues that have been triaged but still in group review (no assignee)](https://github.com/semanticarts/gist/issues?q=is%3Aopen+label%3A%22status%3A+in+review%22+no%3Aassignee+)
     * [Un-triaged issues in reverse chronological order](https://github.com/semanticarts/gist/issues?q=is%3Aissue+is%3Aopen+-label%3A%22status%3A+in+review%22+-label%3A%22status%3A+implementation+specified%22+-label%3A%22status%3A+deferred%22+-label%3A%22status%3A+deferred+for+major+release%22+sort%3Acreated-asc+)
 
-# PRs and Issues Discussed
+# Pull Requests and Issues Discussed
 
 ## Pull Requests
 * [PR #430 - Style guide update for new labeling conventions](https://github.com/semanticarts/gist/pull/430). To be included in 9.6.0.

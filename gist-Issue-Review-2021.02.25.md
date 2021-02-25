@@ -6,6 +6,8 @@
     * None.
 
 * **Discussion topics (reverse chronological - add new topics to bottom of list)**
+    * Usefulness of this wiki - it's a pain to edit in Markdown.
+    * Release this month?
 
 * **Review issues**
 

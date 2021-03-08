@@ -1,6 +1,6 @@
 # Agenda and Notes
 
-* **Attending:** 
+* **Attending:** [Boris](https://github.com/sa-bpelakh) (Facilitator),
 * **Not Attending:** [Rebecca](https://github.com/rjyounes)
 
 * **Review action items from previous meeting**

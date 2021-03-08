@@ -9,6 +9,7 @@
 * **Discussion topics**
   * 10.0.0 release postponed till end of April, no release in March.
   * Release manager needed for the release.
+  * Volunteer to facilitate next meeting on 3/25.
 
 
 * **Review issues**

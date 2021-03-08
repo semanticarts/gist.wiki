@@ -7,7 +7,8 @@
     * Listed under "Review issues" section
 
 * **Discussion topics**
-  * Need release manager for next release.
+  * 10.0.0 release postponed till end of April, no release in March.
+  * Release manager needed for the release.
 
 
 * **Review issues**

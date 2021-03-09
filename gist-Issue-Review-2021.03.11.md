@@ -4,7 +4,7 @@
 * **Not Attending:** [Rebecca](https://github.com/rjyounes)
 
 * **Review action items from previous meeting**
-    * Listed under "Review issues" section
+    * None
 
 * **Discussion topics**
   * 10.0.0 release postponed till end of April, no release in March.

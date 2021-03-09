@@ -39,4 +39,4 @@
 * Review [issue #102 - Problems with `gist:Room`](https://github.com/semanticarts/gist/issues/102), slated for 10.0.0 release.
 
 # Next Meeting
-Thursday, March 11, 2021 9:00am MT 
+[Thursday, March 11, 2021 9:00am MT](gist-Issue-Review-2021.03.11)

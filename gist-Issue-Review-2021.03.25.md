@@ -9,7 +9,7 @@
 
 
 * **Review issues**
-  * Please postpone discussion of [issue #112 Ordered and Ordinal Collections](https://github.com/semanticarts/gist/issues/112) until April.
+  * Discussion of [issue #112 Ordered and Ordinal Collections](https://github.com/semanticarts/gist/issues/112) postponed until April.
   * [Open pull requests](https://github.com/semanticarts/gist/pulls)
   * [Issues with implementation specified but unassigned](https://github.com/semanticarts/gist/issues?q=is%3Aissue+is%3Aopen+label%3A%22status%3A+implementation+specified%22+no%3Aassignee)
   * [Issues that are in review and assigned for further investigation](https://github.com/semanticarts/gist/issues?q=is%3Aopen+label%3A%22status%3A+in+review%22+assignee%3A*)

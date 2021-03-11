@@ -1,6 +1,7 @@
+
 # Agenda and Notes
 
-* **Attending:** [Boris](https://github.com/sa-bpelakh) (Facilitator),
+* **Attending:** [Boris](https://github.com/sa-bpelakh) (Facilitator), [Dan](https://github.com/DanCarey404), [Peter](https://github.com/pwin), [Michael](https://github.com/uscholdm), [Dalia](https://github.com/daliadahleh), [Jamie](https://github.com/Jamie-SA), [Mark](https://github.com/marksem).
 * **Not Attending:** [Rebecca](https://github.com/rjyounes)
 
 * **Review action items from previous meeting**
@@ -25,9 +26,13 @@
 ## Pull Requests
 
 ## Issues
+* [gist local names](https://github.com/semanticarts/gist/issues/188)
+* [Definition of LivingThing](https://github.com/semanticarts/gist/issues/137) 
 
 # New Action Items
-
+  * Release manager needed for 10.0.0 release.
+  * Bring up [consistent class/property local names](https://github.com/semanticarts/gist/issues/188) at the next gist council. [Dan](https://github.com/DanCarey404) will lookup previous discussions to include.
+  * Revisit [definition of LivingThing](https://github.com/semanticarts/gist/issues/137) at the next meeting.
 
 # Next Meeting
 [Thursday, March 25, 2021 9:00am MT](gist-Issue-Review-2021.03.25)

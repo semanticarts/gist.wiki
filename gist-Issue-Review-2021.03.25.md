@@ -4,6 +4,9 @@
 * **Not Attending:** [Rebecca](https://github.com/rjyounes)
 
 * **Review action items from previous meeting**
+  * Release manager needed for 10.0.0 release.
+  * Bring up [consistent class/property local names](https://github.com/semanticarts/gist/issues/188) at the next gist council. [Dan](https://github.com/DanCarey404) will lookup previous discussions to include.
+  * Revisit [definition of LivingThing](https://github.com/semanticarts/gist/issues/137).
 
 * **Discussion topics**
 

@@ -1,6 +1,6 @@
 # Agenda and Notes
 
-* **Attending:** [Rebecca Younes](https://github.com/rjyounes), [Boris Pelakh](https://github.com/sa-bpelakh), [Dalia Dahleh(https://github.com/daliadahleh), [Dan Carey](https://github.com/DanCarey404), [Dave McComb](https://github.com/mkumba), [Michael Uschold](https://github.com/uschold), [Peter Winstanley](https://github.com/pwin)
+* **Attending:** [Rebecca Younes](https://github.com/rjyounes), [Boris Pelakh](https://github.com/sa-bpelakh), [Dalia Dahleh](https://github.com/daliadahleh), [Dan Carey](https://github.com/DanCarey404), [Dave McComb](https://github.com/mkumba), [Michael Uschold](https://github.com/uschold), [Peter Winstanley](https://github.com/pwin)
 
 
 * **Review action items from previous meeting**

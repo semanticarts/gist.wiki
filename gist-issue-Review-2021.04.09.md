@@ -6,6 +6,7 @@
 * **Review action items from previous meeting**
   * Boris will update and create a shared version of spreadsheet attached to [#188](https://github.com/semanticarts/gist/issues/188). Then everyone can review/amend, issues to be resolved at next meeting.
 	  * Postponing this discussion, since 10.0.0 is now postponed till May.
+      * Note: The implementation has already been specified in #188. It was waiting for implementation until the next major release, which will now be 10.0.0. Rebecca has been assigned to the implementation. What is the remaining issue?
 
 * **Discussion topics**
 
@@ -52,6 +53,8 @@ None.
 
 # New Action Items
 * Schedule discussion of issue [#451](https://github.com/semanticarts/gist/issues/451) with Phil Blackwood. To be assigned.
+* [Michael](https://github.com/uschold) to create issue for adding additional units to gist or elsewhere in the repository.
+* [Peter]([Michael Uschold](https://github.com/pwin) to create issue or add to next meeting's discussion points on developing a gist design pattern primer.
 
 # Next Meeting
 Thursday, April 22, 2021 9:00am MT 

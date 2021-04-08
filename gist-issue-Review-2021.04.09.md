@@ -16,7 +16,7 @@
 		  * Dan: Dan, Michael, and MarkW conceived of the idea. Was never supposed to be instantiated directly. 
 		  * Rebecca: Semantically weird to put times and other properties on `rdf:Statement`.
 		  * Peter: Helpful to have a primer on design patterns. 
-  * Schedule review of issue [#451](https://github.com/semanticarts/gist/issues/451). 
+  * Schedule review of issue [#451: Simplify Magnitude and Unit of Measure](https://github.com/semanticarts/gist/issues/451). 
 	  * Dave: we should resolve this before we push 10.0.0
 	  * Upshot of proposal: remove original version of units of measure and only use coherent units
 	  * Dan: without addressing merits of proposal itself, I recall that one client commented that it was too bulky. Would be a plus to shrink it down.
@@ -48,13 +48,13 @@
 ## Pull Requests
 None discussed.
 ## Issues
-[Issue #112: Ordered and Ordinal Collections](https://github.com/semanticarts/gist/issues/112). Major change - will implement for 10.0.0.
- [Issue #424: ComplexRelationship class](https://github.com/semanticarts/gist/issues/424). Consensus is to close and make a design pattern rather than a class.
+* [Issue #112: Ordered and Ordinal Collections](https://github.com/semanticarts/gist/issues/112). Major change - will implement for 10.0.0.
+* [Issue #424: ComplexRelationship class](https://github.com/semanticarts/gist/issues/424). Consensus is to close and make a design pattern rather than a class.
 
 # New Action Items
-* Schedule discussion of issue [#451](https://github.com/semanticarts/gist/issues/451) with Phil Blackwood. To be assigned.
-* [Michael](https://github.com/uschold) to create issue for adding additional units to gist or elsewhere in the repository.
-* [Peter](https://github.com/pwin) to create issue or add to next meeting's discussion points on developing a gist design pattern primer.
+* Schedule discussion of issue [#451: Simplify Magnitude and Unit of Measure](https://github.com/semanticarts/gist/issues/451) with Phil Blackwood. To be assigned.
+* [Michael](https://github.com/uschold) to create issue for adding additional units to gist or elsewhere in the repository?
+* [Peter](https://github.com/pwin) to create issue or add to next meeting's discussion points on developing a gist design pattern primer?
 
 # Next Meeting
 Thursday, April 22, 2021 9:00am MT 

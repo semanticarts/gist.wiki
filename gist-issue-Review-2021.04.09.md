@@ -1,6 +1,6 @@
 # Agenda and Notes
 
-* **Attending:** [Rebecca Younes](https://github.com/rjyounes), [Boris Pelakh](https://github.com/sa-bpelakh), [Dalia Dahleh], (https://github.com/daliadahleh), [Dan Carey](https://github.com/DanCarey404), [Dave McComb](https://github.com/mkumba), [Michael Uschold](https://github.com/uschold), [Peter Winstanley](https://github.com/pwin)
+* **Attending:** [Rebecca Younes](https://github.com/rjyounes), [Boris Pelakh](https://github.com/sa-bpelakh), [Dalia Dahleh(https://github.com/daliadahleh), [Dan Carey](https://github.com/DanCarey404), [Dave McComb](https://github.com/mkumba), [Michael Uschold](https://github.com/uschold), [Peter Winstanley](https://github.com/pwin)
 
 
 * **Review action items from previous meeting**
@@ -27,7 +27,7 @@
 	  * DECISION: Push 10.0.0 out to end of May. Next release will be 9.7.0 at end of April.
   * Bring up [consistent class/property local names](https://github.com/semanticarts/gist/issues/188) at the next gist council. [Dan](https://github.com/DanCarey404) will look up previous discussions to include.
     * Note: The implementation has already been specified in [#188](https://github.com/semanticarts/gist/issues/188). It was waiting for implementation until the next major release, which will now be 10.0.0. Rebecca has been assigned to the implementation. What is the remaining issue?
-    * Deferring this discussion since not relevant 
+    * Deferring this discussion since not relevant to next release
    * Development of a primer for design patterns - discussion for next meeting.
 	   * Rebecca: do we want to publish our design patterns? - this is our secret sauce.
 	   * Peter: this just means we don't publish the primer, but use it as an internal document.

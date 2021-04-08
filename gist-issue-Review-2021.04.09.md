@@ -54,7 +54,7 @@ None.
 # New Action Items
 * Schedule discussion of issue [#451](https://github.com/semanticarts/gist/issues/451) with Phil Blackwood. To be assigned.
 * [Michael](https://github.com/uschold) to create issue for adding additional units to gist or elsewhere in the repository.
-* [Peter]([Michael Uschold](https://github.com/pwin) to create issue or add to next meeting's discussion points on developing a gist design pattern primer.
+* [Peter](https://github.com/pwin) to create issue or add to next meeting's discussion points on developing a gist design pattern primer.
 
 # Next Meeting
 Thursday, April 22, 2021 9:00am MT 

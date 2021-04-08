@@ -10,7 +10,6 @@
 
 * **Discussion topics**
 
-  * Release manager needed for 10.0.0 release.
   * Schedule review of issue [#451](https://github.com/semanticarts/gist/issues/451). 
   * Bring up [consistent class/property local names](https://github.com/semanticarts/gist/issues/188) at the next gist council. [Dan](https://github.com/DanCarey404) will lookup previous discussions to include.
     * Note: The implementation has already been specified in [#188](https://github.com/semanticarts/gist/issues/188). It was waiting for implementation until the next major release, which will now be 10.0.0. Rebecca has been assigned to the implementation. What is the remaining issue?

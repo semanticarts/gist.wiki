@@ -46,7 +46,7 @@
 # Pull Requests and Issues Discussed
 
 ## Pull Requests
-None.
+None discussed.
 ## Issues
 [Issue #112: Ordered and Ordinal Collections](https://github.com/semanticarts/gist/issues/112). Major change - will implement for 10.0.0.
  [Issue #424: ComplexRelationship class](https://github.com/semanticarts/gist/issues/424). Consensus is to close and make a design pattern rather than a class.

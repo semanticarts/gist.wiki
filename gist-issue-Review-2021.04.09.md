@@ -1,7 +1,9 @@
 # Agenda and Notes
 
-* **Attending:** [Boris](https://github.com/sa-bpelakh) (Facilitator), [Dan](https://github.com/DanCarey404), [Peter](https://github.com/pwin), [Michael](https://github.com/uscholdm), [Dalia](https://github.com/daliadahleh), [Jamie](https://github.com/Jamie-SA).
-* **Not Attending:** [Rebecca](https://github.com/rjyounes)
+* **Attending:** [Rebecca](https://github.com/rjyounes), 
+
+[Boris](https://github.com/sa-bpelakh) (Facilitator), [Dan](https://github.com/DanCarey404), [Peter](https://github.com/pwin), [Michael](https://github.com/uscholdm), [Dalia](https://github.com/daliadahleh), [Jamie](https://github.com/Jamie-SA).
+* **Not Attending:** 
 
 * **Review action items from previous meeting**
   * Release manager needed for 10.0.0 release.

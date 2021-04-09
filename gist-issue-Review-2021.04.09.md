@@ -52,7 +52,7 @@ None discussed.
 * [Issue #424: ComplexRelationship class](https://github.com/semanticarts/gist/issues/424). Consensus is to close and make a design pattern rather than a class.
 
 # New Action Items
-* Schedule discussion of issue [#451: Simplify Magnitude and Unit of Measure](https://github.com/semanticarts/gist/issues/451) with Phil Blackwood. To be assigned.
+* [Rebecca](https://github.com/rjyounes) Schedule discussion of issue [#451: Simplify Magnitude and Unit of Measure](https://github.com/semanticarts/gist/issues/451) with Phil Blackwood.
 * [Michael](https://github.com/uschold) to create issue for adding additional units to gist or elsewhere in the repository?
 * [Peter](https://github.com/pwin) to create issue or add to next meeting's discussion points on developing a gist design pattern primer?
 

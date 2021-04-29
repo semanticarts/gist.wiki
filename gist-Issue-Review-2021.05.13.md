@@ -13,7 +13,7 @@
 
 * **Review issues**
 
-  * Phil Blackwood's issue [#451: Simplify Magnitude and Unit of Measure](https://github.com/semanticarts/gist/issues/451).
+  * Phil Blackwood's issue [#451: Simplify Magnitude and Unit of Measure](https://github.com/semanticarts/gist/issues/451). @uschold are we ready for this?
   * Issue [#463: Add predefined MimeType instances](https://github.com/semanticarts/gist/issues/463) 
   * [Open pull requests](https://github.com/semanticarts/gist/pulls)
   * [Issues with implementation specified but unassigned](https://github.com/semanticarts/gist/issues?q=is%3Aissue+is%3Aopen+label%3A%22status%3A+implementation+specified%22+no%3Aassignee)

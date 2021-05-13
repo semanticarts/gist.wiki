@@ -10,9 +10,11 @@
 
 * **Discussion topics**
 
+  * Release 10.0.0 planning and issue [#451: Simplify Magnitude and Unit of Measure](https://github.com/semanticarts/gist/issues/451).
+
 * **Review issues**
 
-  * Phil Blackwood's issue [#451: Simplify Magnitude and Unit of Measure](https://github.com/semanticarts/gist/issues/451). @uschold are we ready for this?
+  * Phil Blackwood's issue [#451: Simplify Magnitude and Unit of Measure](https://github.com/semanticarts/gist/issues/451). [Michael](https://github.com/uschold) are we ready for this?
   * Issue [#463: Add predefined MimeType instances](https://github.com/semanticarts/gist/issues/463) 
   * [Open pull requests](https://github.com/semanticarts/gist/pulls)
   * [Issues slated for next release but unassigned](https://github.com/semanticarts/gist/issues?q=is%3Aissue+is%3Aopen+project%3Asemanticarts%2Fgist%2F19+no%3Aassignee)

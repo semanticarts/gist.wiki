@@ -29,15 +29,15 @@
   * [Issues that have been triaged but are still in group review (no assignee)](https://github.com/semanticarts/gist/issues?q=is%3Aopen+label%3A%22status%3A+in+review%22+no%3Aassignee+)
   * [Un-triaged issues in reverse chronological order](https://github.com/semanticarts/gist/issues?q=is%3Aissue+is%3Aopen+-label%3A%22status%3A+in+review%22+-label%3A%22status%3A+implementation+specified%22+-label%3A%22status%3A+deferred%22+-label%3A%22status%3A+deferred+for+major+release%22+sort%3Acreated-asc+)
 
-# Pull Requests and Issues Discussed
 
-## Pull Requests
+# Pull requests Reviewed
+
 None.
-## Issues
+
+# Issues Reviewed
 
 * [Issue #473: Change filenames of gist visualizations in release package](https://github.com/semanticarts/gist/issues/473). Closed and morphed into a task for broader documentation changes (see New Action Items) for next release.
-* [Issue #389:# Add annotation properties to indicate intended usage of properties](https://github.com/semanticarts/gist/issues/389). Duplicated in [#472](https://github.com/semanticarts/gist/issues/472). Will implement for next release.
-* [Issue #463: Add predefined MimeType instances for the most common types](https://github.com/semanticarts/gist/issues/463). Will implement for next release.
+* [Issue #389:# Add annotation properties to indicate intended usage of properties](https://github.com/semanticarts/gist/issues/389). Duplicated in [#472](https://github.com/semanticarts/gist/issues/472). Will implement for next release.* [Issue #463: Add predefined MimeType instances for the most common types](https://github.com/semanticarts/gist/issues/463). Will implement for next release.
 
 # New Action Items
 * [Boris Pelakh](https://github.com/sa-bpelakh) to create new issue for documentation and assign to himself, [Peter Winstanley](https://github.com/pwin), and [Michael Uschold](https://github.com/uschold). They will create some combination of Michael's spreadsheets and Peter's Kindle book.

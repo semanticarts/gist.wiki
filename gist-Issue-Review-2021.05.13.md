@@ -10,7 +10,7 @@
 
 * **Discussion topics**
 
-  * Release 10.0.0 planning and issue [#451: Simplify Magnitude and Unit of Measure](https://github.com/semanticarts/gist/issues/451).
+  * Release 10.0.0 planning, including issue [#451: Simplify Magnitude and Unit of Measure](https://github.com/semanticarts/gist/issues/451). Can we do a 10.0.0 release without it?
 
 * **Review issues**
 

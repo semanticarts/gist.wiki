@@ -1,16 +1,23 @@
 # Agenda and Notes
 
-* **Attending:** Rebecca, 
+* **Attending:** [Rebecca Younes](https://github.com/rjyounes), [Boris Pelakh](https://github.com/sa-bpelakh), [Michael Uschold](https://github.com/uschold), [Mark Wallace](https://github.com/marksem), [Dalia Dahleh](https://github.com/daliadahleh), [Jamie Gulden](https://github.com/Jamie-SA), [Peter Winstanley](https://github.com/pwin), [Meika Ungricht](https://github.com/ungricht)
 
 * **Review action items from previous meeting**
 
   * _Deferred_ [Peter](https://github.com/pwin) to create issue or add to next meeting's discussion points on developing a gist design pattern primer?
   * [Boris](https://github.com/sa-bpelakh) will send naming spreadsheet to Rebecca. **DONE**
-  * [Dan](https://github.com/DanCarey404) will schedule a meeting to get Ted Hills involved in Geo discussion, potentially targeting v11.0.0.
+  * _Deferred_ [Dan](https://github.com/DanCarey404) will schedule a meeting to get Ted Hills involved in Geo discussion, potentially targeting v11.0.0.
 
 * **Discussion topics**
 
   * Release 10.0.0 planning, including issue [#451: Simplify Magnitude and Unit of Measure](https://github.com/semanticarts/gist/issues/451). Can we do a 10.0.0 release without it?
+    * Could pull units and measures out into a separate module first, then look into the restructuring later. 
+      * Can we make a clean break? 
+      * Would allow people to use QUDT with gist core.
+      * Is this a major change? Only requires users to make an additional import.
+      * Michael: doesn't make sense to do as a preliminary step, since after remodeling we might want to put It back into gist core.
+    * Conclusion: go ahead with 10.0.0 as next release. Save units of measure and magnitudes for a subsequent release.
+      * Postpone to end of June. Issues other than [#188](https://github.com/semanticarts/gist/issues/188) should be complete by end of May.
 
 * **Review issues**
 
@@ -25,10 +32,15 @@
 # Pull Requests and Issues Discussed
 
 ## Pull Requests
-
+None.
 ## Issues
 
+* [Issue #473: Change filenames of gist visualizations in release package](https://github.com/semanticarts/gist/issues/473). Closed and morphed into a task for broader documentation changes (see New Action Items) for next release.
+* [Issue #389:# Add annotation properties to indicate intended usage of properties](https://github.com/semanticarts/gist/issues/389). Duplicated in [#472](https://github.com/semanticarts/gist/issues/472). Will implement for next release.
+* [Issue #463: Add predefined MimeType instances for the most common types](https://github.com/semanticarts/gist/issues/463). Will implement for next release.
+
 # New Action Items
+* [Boris Pelakh](https://github.com/sa-bpelakh) to create new issue for documentation and assign to himself, [Peter Winstanley](https://github.com/pwin), and [Michael Uschold](https://github.com/uschold). They will create some combination of Michael's spreadsheets and Peter's Kindle book.
 
 
 # Next Meeting

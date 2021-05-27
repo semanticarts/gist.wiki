@@ -11,6 +11,7 @@
 * **Discussion topics**
 
   * Are changes to or additions of annotation properties a patch or minor change? Relates to PR [#449: Domain and range includes](https://github.com/semanticarts/gist/pull/479), to which an answer is required before merging.
+  * Review existing branches to see if any can be deleted. A branch should be manually deleted when a PR is merged.
 
 * **Review issues**
 

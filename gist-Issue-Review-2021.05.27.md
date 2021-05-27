@@ -4,6 +4,7 @@
 
 * **Review action items from previous meeting**
 
+  * [Boris Pelakh](https://github.com/sa-bpelakh) to create new issue for documentation and assign to himself, [Peter Winstanley](https://github.com/pwin), and [Michael Uschold](https://github.com/uschold). They will create some combination of Michael's spreadsheets and Peter's Kindle book.
   * _Deferred_ [Peter](https://github.com/pwin) to create issue or add to next meeting's discussion points on developing a gist design pattern primer?
   * _Deferred_ [Dan](https://github.com/DanCarey404) will schedule a meeting to get Ted Hills involved in Geo discussion, potentially targeting v11.0.0.
 

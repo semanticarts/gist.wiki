@@ -9,7 +9,7 @@
 
 * **Discussion topics**
 
-
+  * Are changes/additions to annotation properties a patch or minor change? Relates to PR [#449: Domain and range includes](https://github.com/semanticarts/gist/pull/479), to which an answer is required before merging.
 
 * **Review issues**
 

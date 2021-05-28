@@ -26,8 +26,7 @@
     * TO DO (Rebecca): There are two branches not associated with open PRs. Figure out whether they can be deleted.
   * Where are we with the magnitudes and units PR?
     * Michael has spent time reviewing it. Needs more time. Will review Dave's proposal to break into 5 independent issues. Will not include in 10.0.0.
-  * Comfort level with merge conflicts - do people need a short tutorial?
-    * No current need.
+   * Release 10.0.0 still scheduled for end of June.
 
 * **Review issues**
 

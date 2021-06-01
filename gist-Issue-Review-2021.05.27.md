@@ -51,7 +51,7 @@
 
 # New Action Items
 
-* Add to style guide: Don't use `rdf:Property` and `rdfs:Class` from other ontologies. (Rebecca) DONE: added as issue [#487[(https://github.com/semanticarts/gist/issues/487).
+* Add to style guide: Don't use `rdf:Property` and `rdfs:Class` from other ontologies. (Rebecca) [#487[(https://github.com/semanticarts/gist/issues/487).
 * There are two branches not associated with open PRs. Figure out whether they can be deleted. (Rebecca)
 
 # Next Meeting

@@ -5,6 +5,11 @@
 
 * **Review action items from previous meeting**
 
+  * Add to style guide: Don't use `rdf:Property` and `rdfs:Class` from other ontologies. (Rebecca) Added issue [#487](https://github.com/semanticarts/gist/issues/487).
+  * There are two branches not associated with open PRs. Figure out whether they can be deleted. (Rebecca)
+  * _Deferred_ [Peter](https://github.com/pwin) to create issue or add to next meeting's discussion points on developing a gist design pattern primer?
+  * _Deferred_ [Dan](https://github.com/DanCarey404) will schedule a meeting to get Ted Hills involved in Geo discussion, potentially targeting v11.0.0.
+
 * **Discussion topics**
 
 * **Review issues**

@@ -13,7 +13,7 @@
   * _Deferred_ [Dan](https://github.com/DanCarey404) will schedule a meeting to get Ted Hills involved in Geo discussion, potentially targeting v11.0.0.
 
 * **Discussion topics**
-  * Release manager for June `10.0.0` release. 
+  * Release manager needed for June `10.0.0` release. 
 
 * **Review issues**
   * [#112: Ordered Collections](https://github.com/semanticarts/gist/issues/112)
@@ -25,7 +25,7 @@
 
 
 # Pull Requests Reviewed
-None.
+* None.
 
 # Issues Reviewed
  * [#112: Ordered Collections](https://github.com/semanticarts/gist/issues/112). To be included in `10.0.0` release.

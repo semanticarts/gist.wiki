@@ -7,12 +7,14 @@
 
   * Send request for volunteer for release manager for `10.0.0` (Rebecca).
   * _Deferred_ [Peter](https://github.com/pwin) to create issue or add to next meeting's discussion points on developing a gist design pattern primer?
-  * _Deferred_ [Dan](https://github.com/DanCarey404) will schedule a meeting to get Ted Hills involved in Geo discussion, potentially targeting v11.0.0.
+  * _Deferred_ [Dan](https://github.com/DanCarey404) will schedule a meeting to get Ted Hills involved in Geo discussion, potentially targeting version `11.0.0`.
   
 * **Discussion topics**
+	* `10.0.0` release manager needed
 
 * **Review issues**
 
+  * [#188: Local name conventions](https://github.com/semanticarts/gist/issues/188)
   * [Open pull requests](https://github.com/semanticarts/gist/pulls)
   * [Issues slated for next release but unassigned](https://github.com/semanticarts/gist/issues?q=is%3Aissue+is%3Aopen+project%3Asemanticarts%2Fgist%2F19+no%3Aassignee)
   * [Issues that are in review and assigned for further investigation](https://github.com/semanticarts/gist/issues?q=is%3Aopen+label%3A%22status%3A+in+review%22+assignee%3A*)

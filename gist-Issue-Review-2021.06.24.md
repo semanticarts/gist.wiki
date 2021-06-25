@@ -1,19 +1,21 @@
 
 # Agenda and Notes
 
-* **Attending:** 
+* **Attending:** [Rebecca Younes](https://github.com/rjyounes) , [Boris Pelakh](https://github.com/sa-bpelakh), [Michael Uschold](https://github.com/uschold)
 
 * **Review action items from previous meeting**
 
-  * Send request for volunteer for release manager for `10.0.0` (Rebecca).
+  * Send request for volunteer for release manager for `10.0.0` (Rebecca). DONE (but no response).
   * _Deferred_ [Peter](https://github.com/pwin) to create issue or add to next meeting's discussion points on developing a gist design pattern primer?
   * _Deferred_ [Dan](https://github.com/DanCarey404) will schedule a meeting to get Ted Hills involved in Geo discussion, potentially targeting version `11.0.0`.
   
 * **Discussion topics**
-	* `10.0.0` release manager needed
+	* `10.0.0` release manager needed.
+	* `10.0.0` release delayed till mid-July.
 
 * **Review issues**
 
+  * Review [project board](https://github.com/semanticarts/gist/projects/19)
   * [#188: Local name conventions](https://github.com/semanticarts/gist/issues/188)
   * [Open pull requests](https://github.com/semanticarts/gist/pulls)
   * [Issues slated for next release but unassigned](https://github.com/semanticarts/gist/issues?q=is%3Aissue+is%3Aopen+project%3Asemanticarts%2Fgist%2F19+no%3Aassignee)
@@ -23,13 +25,12 @@
 
 
 # Pull Requests Reviewed
-
-
+None.
 # Issues Reviewed
-
-
+  * [#188: Local name conventions](https://github.com/semanticarts/gist/issues/188). Discussions underway to define conventions; will be included in `10.0.0` release.
+  
 # New Action Items
-
+None.
 
 # Next Meeting
 

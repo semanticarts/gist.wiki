@@ -1,5 +1,5 @@
 * [Boris Pelakh](https://github.com/sa-bpelakh)
-* Borislav Iordanov TBD
+* [Borislav Iordanov](https://github.com/bolerio)
 * [Dalia Dahleh](https://github.com/daliadahleh)
 * [Dan Carey](https://github.com/DanCarey404)
 * [Dave McComb](https://github.com/mkumba)

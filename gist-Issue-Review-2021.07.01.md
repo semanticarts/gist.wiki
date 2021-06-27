@@ -35,4 +35,4 @@ None.
 
 # Next Meeting
 
-Thursday, July 22, 2021 9:00am MT
+Thursday, July 8, 2021 9:00am MT

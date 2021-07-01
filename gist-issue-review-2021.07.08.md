@@ -11,10 +11,7 @@
   * _Deferred_ [Dan](https://github.com/DanCarey404) will schedule a meeting to get Ted Hills involved in Geo discussion, potentially targeting version an upcoming major release.
   
 * **Discussion topics**
-	* `10.0.0` release plans.
-	  * Boris: (1) People are waiting for the ordered collection code. Used new ordered collection model at Nationwide. (2) Makes the project seem more active, lively, and relevant. (3) Releases are low-cost, no motivation to hold one. (4) Customers are not mandated to upgrade. 
-	  * All agree to proceed with `10.0.0` as planned. Boris will check with Dave.
-	  * `10.0.0` release manager needed.
+  * `10.0.0` release manager needed.
 
 
 * **Review issues**

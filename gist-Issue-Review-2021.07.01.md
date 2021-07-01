@@ -11,13 +11,16 @@
   * _Deferred_ [Dan](https://github.com/DanCarey404) will schedule a meeting to get Ted Hills involved in Geo discussion, potentially targeting version `11.0.0`.
   
 * **Discussion topics**
-	* `10.0.0` release manager needed.
+	* `10.0.0` release plans.
+	  * `10.0.0` release manager needed.
 
 
 * **Review issues**
 
+  * [PR #495: Ordered collections](https://github.com/semanticarts/gist/pull/495). Should domains and ranges be defined for the predicates? See comments towards the bottom of the PR.
+	  * [Dalia](https://github.com/daliadahleh): Are there any other open questions about this PR that need to be discussed as a group? (Not word-smithing, please.) 
   * Review [project board](https://github.com/semanticarts/gist/projects/19)
-  * [#188: Local name conventions](https://github.com/semanticarts/gist/issues/188)
+  * [#188: Local name conventions](https://github.com/semanticarts/gist/issues/188). Start where we left off last time.
   * [Open pull requests](https://github.com/semanticarts/gist/pulls)
   * [Issues slated for next release but unassigned](https://github.com/semanticarts/gist/issues?q=is%3Aissue+is%3Aopen+project%3Asemanticarts%2Fgist%2F19+no%3Aassignee)
   * [Issues that are in review and assigned for further investigation](https://github.com/semanticarts/gist/issues?q=is%3Aopen+label%3A%22status%3A+in+review%22+assignee%3A*)

@@ -11,14 +11,15 @@
   * _Deferred_ [Dan](https://github.com/DanCarey404) will schedule a meeting to get Ted Hills involved in Geo discussion, potentially targeting version an upcoming major release.
   
 * **Discussion topics**
-  * `10.0.0` release manager needed.
+	  * `10.0.0` release manager needed.
+	  * Queries for gist upgrade script.
 
 
 * **Review issues**
 
-  * Review [project board](https://github.com/semanticarts/gist/projects/19)
-  * [Issue #188: Local name conventions](https://github.com/semanticarts/gist/issues/188). Start where we left off last time.
+  * Review [project board](https://github.com/semanticarts/gist/projects/19).
   * [Open pull requests](https://github.com/semanticarts/gist/pulls)
+  * [Issue #188: Local name conventions](https://github.com/semanticarts/gist/issues/188). Start where we left off last time.
   * [Issues slated for next release but unassigned](https://github.com/semanticarts/gist/issues?q=is%3Aissue+is%3Aopen+project%3Asemanticarts%2Fgist%2F19+no%3Aassignee)
   * [Issues that are in review and assigned for further investigation](https://github.com/semanticarts/gist/issues?q=is%3Aopen+label%3A%22status%3A+in+review%22+assignee%3A*)
   * [Issues that have been triaged but are still in group review (no assignee)](https://github.com/semanticarts/gist/issues?q=is%3Aopen+label%3A%22status%3A+in+review%22+no%3Aassignee+)

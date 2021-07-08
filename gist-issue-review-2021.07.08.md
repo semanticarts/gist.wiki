@@ -1,9 +1,7 @@
 
-
-
 # Agenda and Notes
 
-* **Attending:** 
+* **Attending:** [Mark Wallace](https://github.com/marksem), [Michael Uschold](https://github.com/uschold), [Jamie Gulden](https://github.com/Jamie-SA), [Rebecca Younes](https://github.com/rjyounes), [Dalia Dahleh](https://github.com/daliadahleh), [Boris Pelakh](https://github.com/sa-bpelakh)
 
 * **Review action items from previous meeting**
   * Boris to touch base with Dave on our recommendation to proceed with the  `10.0.0` release as planned.
@@ -11,8 +9,8 @@
   * _Deferred_ [Dan](https://github.com/DanCarey404) will schedule a meeting to get Ted Hills involved in Geo discussion, potentially targeting version an upcoming major release.
   
 * **Discussion topics**
-	  * `10.0.0` release manager needed.
-	  * Queries for gist upgrade script.
+  * `10.0.0` release manager needed.
+    * Mark will volunteer if we don't get another volunteer.
 
 
 * **Review issues**
@@ -28,13 +26,17 @@
 
 # Pull Requests Reviewed
 
+* [#505: Multiple small issues](https://github.com/semanticarts/gist/pull/503). Ready to merge for `10.0.0`.
+* [#495: Ordered collections](https://github.com/semanticarts/gist/pull/495). Ready to merge for `10.0.0`.
 
 
 # Issues Reviewed
 
+* [Issue #188: Local name conventions](https://github.com/semanticarts/gist/issues/188). Continued discussion to define conventions; will be included in `10.0.0` release.
+* [Issue #505: Queries for `10.0.0` migration script](https://github.com/semanticarts/gist/issues/505). To be included in `10.0.0` release package.
   
 # New Action Items
-
+None.
 
 # Next Meeting
 

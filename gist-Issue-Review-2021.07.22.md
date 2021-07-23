@@ -46,7 +46,7 @@
     
 # New Action Items  
 
-None.  
+* [Rebecca](https://github.com/rjyounes) to make local name proposals on spreadsheet, for review by group before next meeting. 
   
 
 # Next Meeting  

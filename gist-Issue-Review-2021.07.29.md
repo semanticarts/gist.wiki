@@ -1,5 +1,4 @@
-# gist Issue Review 2021-07-29
-  
+
 ## Agenda and Notes  
   
 

@@ -39,7 +39,7 @@
 * [#169: Inverses of precedes predicates](https://github.com/semanticarts/gist/issues/169). Duplicate, closed.
 * Contingent, hypothetical, and planned events: issues [#176](https://github.com/semanticarts/gist/issues/176), [#402](https://github.com/semanticarts/gist/issues/402). In review.
 * [#183: Domain and range on `gist:requires`](https://github.com/semanticarts/gist/issues/183). In review. 
-* [Issue #188: Local name conventions](https://github.com/semanticarts/gist/issues/188). Ongoing.
+* [#188: Local name conventions](https://github.com/semanticarts/gist/issues/188). Ongoing.
 * [#191: `respondsTo`](https://github.com/semanticarts/gist/issues/191). Duplicate, closed.
 * [#505: Queries for migration script](https://github.com/semanticarts/gist/issues/505). Desirable but not required for `10.0.0 ` release.
 

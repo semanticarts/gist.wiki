@@ -1,4 +1,5 @@
-
+# gist Issue Review 2021-07-29
+  
 ## Agenda and Notes  
   
 
@@ -12,10 +13,11 @@
 * **Discussion topics**  
   * Status of release
   * Plan over the coming weeks is to address several large revisions to gist:
-    * Dates and times - starting Aug 5
-    * Units of measures and magnitudes
-    * Geo issues
-    *  Whole-part issues
+    * [Datetime issues](https://github.com/semanticarts/gist/labels/topic%3A%20dates%20and%20times) - starting Aug 5
+    * [Units of measures and magnitudes](https://github.com/semanticarts/gist/labels/topic%3A%20units%20and%20measures)
+    * [Geo issues](https://github.com/semanticarts/gist/labels/topic%3A%20geo%20regions)
+    * [Whole-part issues](https://github.com/semanticarts/gist/issues/152)
+  * I've also reviewed the backlog and assigned insofar as possible either an area or topic label to each issue. Those that have neither are miscellaneous ontology issues. For the future, I propose we tackle these clusters of related issues rather than each one individually as it comes up for review.
 
   
 * **Review issues**  
@@ -49,4 +51,4 @@
   
 
 __Thursday, Aug 5, 2021 9:00am MT__
-* Main topic: [Datetime issues](https://github.com/semanticarts/gist/labels/topic%3A%20dates%20and%20times)
+* Main topic: [Datetime issues](https://github.com/semanticarts/gist/labels/topic%3A%20dates%20and%20times) - led by [Dave McComb](https://github.com/mkumba).

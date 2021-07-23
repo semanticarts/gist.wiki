@@ -49,5 +49,5 @@
 ## Next Meeting  
   
 
-**Thursday, Aug 5, 2021 9:00am MT **
-Main topic: [Datetime issues](https://github.com/semanticarts/gist/labels/topic%3A%20dates%20and%20times)
+__Thursday, Aug 5, 2021 9:00am MT__
+* Main topic: [Datetime issues](https://github.com/semanticarts/gist/labels/topic%3A%20dates%20and%20times)

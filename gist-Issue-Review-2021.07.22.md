@@ -3,7 +3,7 @@
 # Agenda and Notes  
   
 
-* **Attending:**  [Rebecca Younes](https://github.com/rjyounes), [Boris Pelakh](https://github.com/sa-bpelakh), [Dan](https://github.com/DanCarey404) , [Marc Feickert](https://github.com/mdfeickert), [Jamie Gulden](https://github.com/Jamie-SA)
+* **Attending:**  [Rebecca Younes](https://github.com/rjyounes), [Boris Pelakh](https://github.com/sa-bpelakh), [Dan](https://github.com/DanCarey404), [Marc Feickert](https://github.com/mdfeickert), [Jamie Gulden](https://github.com/Jamie-SA)
   
 * **Review action items from previous meeting**  
   * [Boris Pelakh](https://github.com/sa-bpelakh) to touch base with Dave on our recommendation to proceed with the `10.0.0` release as planned. **_Done_**
@@ -37,7 +37,7 @@
 * [#148: Definition of `hasJurisdiction`](https://github.com/semanticarts/gist/issues/148). In review.
 * [#160: `numerator`, `denominator`, `multiplier`, `multiplicand`](https://github.com/semanticarts/gist/issues/160). In review.
 * [#169: Inverses of precedes predicates](https://github.com/semanticarts/gist/issues/169). Duplicate, closed.
-* Contingent, hypothetical, and planned events: issues [#176](https://github.com/semanticarts/gist/issues/176), [#402]((https://github.com/semanticarts/gist/issues/406). In review.
+* Contingent, hypothetical, and planned events: issues [#176](https://github.com/semanticarts/gist/issues/176), [#402](https://github.com/semanticarts/gist/issues/402). In review.
 * [#183: Domain and range on `gist:requires`](https://github.com/semanticarts/gist/issues/183). In review. 
 * [Issue #188: Local name conventions](https://github.com/semanticarts/gist/issues/188). Ongoing.
 * [#191: `respondsTo`](https://github.com/semanticarts/gist/issues/191). Duplicate, closed.

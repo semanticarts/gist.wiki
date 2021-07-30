@@ -47,6 +47,7 @@
 ## New Action Items  
 
  * [Michael](https://github.com/uschold) to submit issue related to `Tag`, `hasTag`, `containedText`, and `uniqueText`.
+* [Rebecca](https://github.com/rjyounes) to finalize a set of proposals for local names and notify group. Group to comment. Aim is to finalize before next meeting.
   
 
 ## Next Meeting  

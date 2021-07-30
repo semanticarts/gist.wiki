@@ -47,6 +47,7 @@
 ## New Action Items  
 
  * [Michael](https://github.com/uschold) to submit issue related to `Tag`, `hasTag`, `containedText`, and `uniqueText`.
+* [Michael](https://github.com/uschold) to contact [Marc](https://github.com/mdfeickert) to work jointly on [issue #160: `numerator`, `denominator`, `multiplier`, `multiplicand`](https://github.com/semanticarts/gist/issues/160)
 * [Rebecca](https://github.com/rjyounes) to finalize a set of proposals for local names and notify group. Group to comment. Aim is to finalize before next meeting. _This issue will not be discussed at future meetings._
   
 

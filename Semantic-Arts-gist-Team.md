@@ -3,6 +3,7 @@
 * [Dalia Dahleh](https://github.com/daliadahleh)
 * [Dan Carey](https://github.com/DanCarey404)
 * [Dave McComb](https://github.com/mkumba)
+* [Doug Beeson](https://github.com/turingtest37)
 * [Jamie Gulden](https://github.com/Jamie-SA)
 * [Marc Feickert](https://github.com/mdfeickert)
 * [Mark Wallace](https://github.com/marksem)

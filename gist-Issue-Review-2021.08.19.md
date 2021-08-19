@@ -1,6 +1,4 @@
-
-# gist Issue Review 2021-08-19  
-
+ 
 ## Agenda and Notes   
      
 * Attending: [Rebecca Younes](https://github.com/rjyounes) ,  

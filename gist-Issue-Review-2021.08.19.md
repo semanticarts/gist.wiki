@@ -1,7 +1,7 @@
  
 ## Agenda and Notes   
      
-* Attending: [Rebecca Younes](https://github.com/rjyounes) ,  
+* Attending: [Rebecca Younes](https://github.com/rjyounes),  
   
 * **Review action items from previous meeting**    
  * [Michael](https://github.com/uschold) to submit issue related to `Tag`, `hasTag`, `containedText`, and `uniqueText`.  

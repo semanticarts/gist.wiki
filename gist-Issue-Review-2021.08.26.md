@@ -2,7 +2,7 @@
 ## Agenda and Notes   
     
  
-* **Attending:** [Rebecca Younes](https://github.com/rjyounes), Jamie, Marc, Boris, Doug, Michael, Dan, Borislav, Dan
+**Attending**: [Rebecca Younes](https://github.com/rjyounes), [Boris Pelakh](https://github.com/sa-bpelakh), [Marc Feickert](https://github.com/mdfeickert), [Michael Uschold](https://github.com/uschold), [Jamie Gulden](https://github.com/Jamie-SA), [Doug Beeson](https://github.com/turingtest37), [Dan Carey](https://github.com/DanCarey404), [Peter Winstanley](https://github.com/pwin), [Borislav Iordanov](https://github.com/bolerio), [Dalia Dahleh](https://github.com/daliadahleh)
     
 * **Review action items from previous meeting**    
   * [Michael](https://github.com/uschold) and [Marc](https://github.com/mdfeickert) to submit issue related to `Tag`, `hasTag`, `containedText`, and `uniqueText`.   

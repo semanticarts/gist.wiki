@@ -14,6 +14,7 @@
     
   * [Status of release](https://github.com/semanticarts/gist/projects/19)
   * Move [gist time rewrite](https://github.com/semanticarts/gist/issues/499) to `10.0.0`?
+    * All other open time-related issues are irrelevant due to new model and have been closed. 
   * Revert to 2nd and 4th Thursdays starting in October. September will be 1st and 3rd due to gist Council on Sept 9.
  
     

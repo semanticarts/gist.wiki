@@ -18,7 +18,7 @@
     * Move [gist time rewrite](https://github.com/semanticarts/gist/issues/499) to `10.0.0`?
       * FYI All other time-related issues are irrelevant due to new model and have been closed. 
       * No: decided against scope creep.
-  * Revert to meetings on 2nd and 4th Thursdays starting in October. September will be 1st and 3rd due to gist Council on Sept 9.
+  * Revert to meetings on 2nd and 4th Thursdays starting in September. 
  
     
     

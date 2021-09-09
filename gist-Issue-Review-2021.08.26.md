@@ -49,6 +49,6 @@ None.
 ## Next Meeting   
     
    
-__Thursday, Sept 2, 2021 9:00am MT__    
+__Thursday, Sept 9, 2021 9:00am MT__    
   
   

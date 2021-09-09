@@ -33,11 +33,8 @@
 
 ## New Action Items   
     
-None.
-    
 
 ## Next Meeting   
-    
    
 
 __Thursday, Sept 23, 2021 9:00am MT__    

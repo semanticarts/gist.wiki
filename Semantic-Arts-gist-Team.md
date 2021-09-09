@@ -4,9 +4,9 @@
 * [Dan Carey](https://github.com/DanCarey404)
 * [Dave McComb](https://github.com/mkumba)
 * [Doug Beeson](https://github.com/turingtest37)
-* Dylan Abney
+* [Dylan Abney](https://github.com/dylan-sa)
 * [Jamie Gulden](https://github.com/Jamie-SA)
-* [Jess Singer](https://github.com/JessSing)
+* [Jess Singer] (https://github.com/JessSing)
 * [Marc Feickert](https://github.com/mdfeickert)
 * [Mark Wallace](https://github.com/marksem)
 * [Meika Ungricht](https://github.com/ungricht)

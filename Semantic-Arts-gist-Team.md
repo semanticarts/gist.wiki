@@ -6,7 +6,7 @@
 * [Doug Beeson](https://github.com/turingtest37)
 * Dylan Abney
 * [Jamie Gulden](https://github.com/Jamie-SA)
-* Jess Singer
+* [Jess Singer] (https://github.com/JessSing)
 * [Marc Feickert](https://github.com/mdfeickert)
 * [Mark Wallace](https://github.com/marksem)
 * [Meika Ungricht](https://github.com/ungricht)

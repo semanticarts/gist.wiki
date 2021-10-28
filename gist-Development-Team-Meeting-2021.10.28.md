@@ -5,7 +5,8 @@
 **Attending**:  [Rebecca Younes](https://github.com/rjyounes)
  
 * **Review action items from previous meetings**    
-  * [Rebecca](https://github.com/rjyounes) to take a pass at updating the release documentation, then run it by Borislav for review. NOT DONE.
+  * [Rebecca](https://github.com/rjyounes) to take a pass at updating the release documentation, then run it by [Borislav Iordanov](https://github.com/bolerio) for review. NOT DONE.
+  * [Rebecca Younes](https://github.com/rjyounes) to give [Borislav Iordanov](https://github.com/bolerio) merge privileges to protected branches. 
    * [Peter Winstanley](https://github.com/pwin) to prepare materials on documentation proposals and schedule a date to discuss at a future meeting. Proposed documentation to include:
 	    * **Reference** document based on class and property names and annotations
 	    * **Primer** - how to use, design patterns, diagrams

@@ -7,7 +7,7 @@
  
 * **Review action items from previous meetings**    
   * [Rebecca](https://github.com/rjyounes) to take a pass at updating the release documentation, then run it by Borislav for review. NOT DONE.
-  * [Boris](https://github.com/sa-bpelakh) to submit PR to rdf-lib for adding gist namespace to the set of defined namespaces. NEEDS REASSIGNMENT.
+  * [Boris](https://github.com/sa-bpelakh) to submit PR to `rdf-lib` for adding gist namespace to the set of defined namespaces. NEEDS REASSIGNMENT.
    * [Peter Winstanley](https://github.com/pwin) to prepare materials on documentation proposals and schedule a date to discuss at a future meeting. Proposed documentation to include:
 	    * **Reference** document based on class and property names and annotations
 	    * **Primer** - how to use, design patterns, diagrams
@@ -16,7 +16,7 @@
 * **Discussion topics**    
   * Volunteer to get merge privileges to protected branches.
 	  * Boris(lav), Doug (with tutorial), Peter?
-  * Dan's presentation of a revised model of geo-political entities and governments developed with Ted Hills. 
+  * [Dan Carey's](https://github.com/DanCarey404), presentation of a revised model of geo-political entities and governments developed with Ted Hills. 
     
  * **Review issues**  
 
@@ -26,7 +26,7 @@
 
 ## New Action Items   
 
-None.
+* [Rebecca Younes](https://github.com/rjyounes) to give [Borislav Iordanov](https://github.com/bolerio) merge privileges to protected branches. 
 
 ## Next Meeting   
     

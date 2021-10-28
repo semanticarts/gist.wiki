@@ -1,4 +1,3 @@
-* [Boris Pelakh](https://github.com/sa-bpelakh)
 * [Borislav Iordanov](https://github.com/bolerio)
 * [Dalia Dahleh](https://github.com/daliadahleh)
 * [Dan Carey](https://github.com/DanCarey404)
@@ -14,3 +13,4 @@
 * [Peter Winstanley](https://github.com/pwin)
 * [Rebecca Younes](https://github.com/rjyounes) 
 * [Steve Steward](https://github.com/stewardont)
+* [Boris Pelakh](https://github.com/sa-bpelakh) (emeritus)

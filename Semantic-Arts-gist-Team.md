@@ -8,7 +8,6 @@
 * [Jess Singer](https://github.com/JessSing)
 * [Marc Feickert](https://github.com/mdfeickert)
 * [Mark Wallace](https://github.com/marksem)
-* [Meika Ungricht](https://github.com/ungricht)
 * [Michael Uschold](https://github.com/uschold)
 * [Peter Winstanley](https://github.com/pwin)
 * [Rebecca Younes](https://github.com/rjyounes) 

@@ -4,7 +4,7 @@
 ## Agenda and Notes   
     
    
-**Attending**:  [Rebecca Younes](https://github.com/rjyounes), [Jess Singer] (https://github.com/JessSing)
+**Attending**:  [Rebecca Younes](https://github.com/rjyounes), [Jess Singer](https://github.com/JessSing)
  
 * **Review action items from previous meetings**    
   * [Rebecca](https://github.com/rjyounes) to take a pass at updating the release documentation, then run it by [Borislav Iordanov](https://github.com/bolerio) for review. NOT DONE.

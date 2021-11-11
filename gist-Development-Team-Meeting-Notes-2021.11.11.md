@@ -1,6 +1,4 @@
 
-  
-# gist Development Team Meeting 2021-10-28  
     
 
 ## Agenda and Notes   

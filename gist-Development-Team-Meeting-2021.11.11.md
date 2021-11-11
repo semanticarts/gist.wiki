@@ -44,3 +44,7 @@ None.
     
   
 __Thursday, Dec 9, 2021 9:00am MT__    
+
+### Additional discussion topics
+
+* What constitutes a quorum for making decisions?

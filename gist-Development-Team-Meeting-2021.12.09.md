@@ -1,6 +1,4 @@
 
-# gist Development Team Meeting 2021-12-09   
-    
 ## Attending
 * [Rebecca Younes](https://github.com/rjyounes)
 *  [Dan Carey](https://github.com/DanCarey404)

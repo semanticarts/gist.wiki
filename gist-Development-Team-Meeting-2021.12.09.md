@@ -61,7 +61,7 @@ None.
 ## Next Meeting   
     
    
-__Thursday, Dec 23, 2021 9:00am MT__    
+__Thursday, Dec 30, 2021 9:00am MT__    
   
   
     

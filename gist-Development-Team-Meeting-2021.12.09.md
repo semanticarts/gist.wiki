@@ -5,7 +5,7 @@
 * [Mark Wallace](https://github.com/marksem)
 * [Michael Uschold](https://github.com/uschold)
 * [Dave McComb](https://github.com/mkumba)
- * Phil Blackwood
+* [Phil Blackwood](https://github.com/philblackwood)
 * [Jamie Gulden](https://github.com/Jamie-SA)
 * [Jess Singer](https://github.com/JessSing)
 * [Dylan Abney](https://github.com/dylan-sa)

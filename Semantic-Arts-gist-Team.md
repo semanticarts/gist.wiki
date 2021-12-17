@@ -12,5 +12,5 @@
 * [Peter Winstanley](https://github.com/pwin)
 * [Phil Blackwood](https://github.com/philblackwood)
 * [Rebecca Younes](https://github.com/rjyounes) 
-* [Steve Steward](https://github.com/stewardont)
+* Scott Looney
 * [Boris Pelakh](https://github.com/sa-bpelakh) (emeritus)

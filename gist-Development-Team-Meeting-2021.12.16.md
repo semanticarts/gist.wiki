@@ -1,7 +1,16 @@
-
+ 
+    
 ## Attending
+* [Borislav Iordanov](https://github.com/bolerio)
+* [Dave McComb](https://github.com/mkumba)
+* [Dylan Abney](https://github.com/dylan-sa)
+* [Jamie Gulden](https://github.com/Jamie-SA)
+* [Jess Singer](https://github.com/JessSing)
+* [Marc Feickert](https://github.com/mdfeickert)
+* [Michael Uschold](https://github.com/uschold)
+* [Peter Winstanley](https://github.com/pwin)
+* [Phil Blackwood](https://github.com/philblackwood)
 * [Rebecca Younes](https://github.com/rjyounes)
-
 
 
 ## Agenda and Notes   
@@ -16,8 +25,22 @@
     
 * **Discussion topics**    
    * Next release
-	   * 10.1.0 or 11.0.0?
-	   * Is [Doug](https://github.com/turingtest37) still available to serve as release manager?
+	   * 10.1.0 or 11.0.0?	
+	     * Mark brought up the issue about frequent releases.
+	     * Rebecca: We have infrastructure in place to distinguish major and minor releases and provide migration scripts for major releases.
+	     * Michael: Release on an as-needed basis?
+	     * Rebecca: Better to have a target as a motivator - which we don't need to stick to religiously. We've said roughly once per month, but only if we have enough to release. Users also like to see that a project is under active development before adoption.
+	     * Peter: Can we issue patch releases in a separate development stream?
+	     * Rebecca: Yes, we can do so by creating a branch off the release tag, but in practice we have never used this. Software bugs can break things in a way that errors in an ontology typically don't.
+	     * Dave: Pace around major releases: If we have something legitimately better, even if not backward compatible, we should get it out as quickly as we can. Users can always stay on older release if desired.
+	     * Dave: Four things queued up:
+		     * Time
+		     * Countries
+		     * GeoSPARQL
+		     * Units and magnitudes
+	     * 11.0.0 - Time and countries -  next release - target January 2022
+	     * 12.0.0 - GeoSPARQL and units/magnitudes
+	     * Smaller releases in between as desired
     
  * **Review issues**    
    * Review [project board](https://github.com/semanticarts/gist/projects/20).  
@@ -30,17 +53,20 @@
 
 ## Issues Reviewed   
   
-
+* [Issue #523: Navigational parent/child](https://github.com/semanticarts/gist/issues/523)
+* [Issue #388: Year precision](https://github.com/semanticarts/gist/issues/388)
+* [Issue #176: Planned events](https://github.com/semanticarts/gist/issues/176)
   
 
 ## Pull Requests Reviewed   
   
+  None.
   
     
 
 ## New Action Items   
   
-
+None.
 
  
 ## Next Meeting   

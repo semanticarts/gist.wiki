@@ -72,7 +72,7 @@ None.
 ## Next Meeting   
     
    
-__Thursday, Jan 16, 2022 9:00am MT__    
+__Thursday, Jan 13, 2022 9:00am MT__    
   
   
     

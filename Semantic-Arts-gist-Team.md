@@ -11,5 +11,5 @@
 * [Michael Uschold](https://github.com/uschold)
 * [Peter Winstanley](https://github.com/pwin)
 * [Rebecca Younes](https://github.com/rjyounes) 
-* Scott Looney
+* [Scott Looney](https://github.com/wslooney)
 * [Boris Pelakh](https://github.com/sa-bpelakh) (emeritus)

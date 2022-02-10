@@ -1,6 +1,4 @@
 
-# gist Development Team Meeting 2022-02-10 
-    
   ## Attending
 
 * [Rebecca Younes](https://github.com/rjyounes) 

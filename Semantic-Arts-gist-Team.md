@@ -1,4 +1,4 @@
-* [Borislav Iordanov](https://github.com/bolerio)
+* [Boris Iordanov](https://github.com/bolerio)
 * [Dalia Dahleh](https://github.com/daliadahleh)
 * [Dan Carey](https://github.com/DanCarey404)
 * [Dave McComb](https://github.com/mkumba)

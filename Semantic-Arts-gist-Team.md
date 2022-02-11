@@ -10,6 +10,7 @@
 * [Mark Wallace](https://github.com/marksem)
 * [Michael Uschold](https://github.com/uschold)
 * [Peter Winstanley](https://github.com/pwin)
+* [Phil Blackwood](https://github.com/philblackwood)
 * [Rebecca Younes](https://github.com/rjyounes) 
 * [Scott Looney](https://github.com/wslooney)
 * [Boris Pelakh](https://github.com/sa-bpelakh) (emeritus)

@@ -14,7 +14,7 @@
 
 * **Review action items from previous meetings**    
    * [Dan](https://github.com/DanCarey404) to submit PR for  [Issue #215: `Country` and `CountryGovernment`](https://github.com/semanticarts/gist/issues/215). IN PROGRESS.  
-   *  Dave to review license options again.  
+   *  Dave to review license options again. DONE. 
    * [Rebecca](https://github.com/rjyounes) to take a pass at updating the release documentation, then run it by [Borislav Iordanov](https://github.com/bolerio) for review. NOT DONE.   
     
 * **Discussion topics**    

@@ -55,6 +55,7 @@ None.
 
 * [Dan Carey](https://github.com/DanCarey404) to write examples of datetime model changes in release documentation. [Phil Blackwood](https://github.com/philblackwood) and [Rebecca Younes](https://github.com/rjyounes) have volunteered to assist or review.    
 * [Peter Winstanley](https://github.com/pwin) volunteers to write a script, using the framework provided in the gist 10 migration scripts.
+* [Peter Winstanley](https://github.com/pwin) to update Kindle documentation once all PRs for the release have been submitted.
 
   
     

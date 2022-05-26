@@ -78,7 +78,7 @@ None.
 
 
 ## New Action Items
-None.
+Try to finalize the namespace issue for the next meeting.
 
 ## Next Meeting
 

@@ -57,6 +57,7 @@
 					  * How much coordination, overlap, separation dictates separate governance?
 				  * Versioning - if versioned separately, different repos but not necessarily different namespaces
 				  * Modularity - allows the possibility of namespaces, but doesn't require it
+                                  * License
 				  * Convenience (not decisive):
 					  * Moving terms from one ontology to another
 					  * Not having to remember which namespace a term is in
@@ -69,7 +70,7 @@
 
 
 ## Issues Reviewed
-None.
+None. 
 
 
 ## Pull Requests Reviewed

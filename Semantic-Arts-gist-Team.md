@@ -14,4 +14,4 @@
 * [Rebecca Younes](https://github.com/rjyounes)
 * [Ryan Hohimer](https://github.com/rhohimer) 
 * [Scott Looney](https://github.com/wslooney)
-* [Boris Pelakh](https://github.com/sa-bpelakh) (emeritus)
+* Steve Chalem

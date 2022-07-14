@@ -14,4 +14,4 @@
 * [Rebecca Younes](https://github.com/rjyounes)
 * [Ryan Hohimer](https://github.com/rhohimer) 
 * [Scott Looney](https://github.com/wslooney)
-* Steve Chalem
+* [Steven Chalem](https://github.com/stevenchalem)

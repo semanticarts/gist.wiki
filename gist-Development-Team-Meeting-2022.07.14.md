@@ -11,7 +11,7 @@
 * [Peter Winstanley](https://github.com/pwin)
 * [Rebecca Younes](https://github.com/rjyounes)
 * [Scott Looney](https://github.com/wslooney)
-* Steve Chalem
+* [Steve Chalem](https://github.com/stevenchalem)
  
 ## Agenda and Notes   
   

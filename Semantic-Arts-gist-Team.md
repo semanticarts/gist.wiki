@@ -7,7 +7,6 @@
 * [Jamie Gulden](https://github.com/Jamie-SA)
 * [Jess Singer](https://github.com/JessSing)
 * [Justin Dowdy](https://github.com/justin2004)
-* [Marc Feickert](https://github.com/mdfeickert)
 * [Mark Wallace](https://github.com/marksem)
 * [Michael Uschold](https://github.com/uschold)
 * [Peter Winstanley](https://github.com/pwin)

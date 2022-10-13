@@ -25,7 +25,7 @@
   * New strategy for release notes. We need a new strategy for handling release notes, as there are many merge conflicts that can be time-consuming to resolve. My proposal is to create a directory for release notes in the repository, and create a new file for each release note indicating whether it's a major, minor, or patch update. During the release process, on the release branch, the release manager would copy these notes to the relevant section of `ReleaseNotes.md` and delete the files.
   * [Inverse issues](https://github.com/semanticarts/gist/labels/topic%3A%20inverses) - see especially comment thread on [issue #506](https://github.com/semanticarts/gist/issues/506).
   * [Project board](https://github.com/semanticarts/gist/projects/23)
-  * [Units and magnitudes](https://github.com/semanticarts/gist/labels/topic%3A%20units%20and%20measures) - discussion and slides will added to [issue #451](https://github.com/semanticarts/gist/issues/451).
+  * [Units and magnitudes](https://github.com/semanticarts/gist/labels/topic%3A%20units%20and%20measures) - discussion and slides will added to [issue #759](https://github.com/semanticarts/gist/issues/759).
 
 
 ## Pull Requests Reviewed   

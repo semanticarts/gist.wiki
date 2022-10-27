@@ -31,7 +31,7 @@ None.
 
 ## Next Meeting   
     
-**Thursday, November 10, 2022 9:00am MT**    
+**Thursday, November 10, 2022, 9:00am MT**    
 
 Agenda: Units and magnitudes
 

@@ -33,3 +33,5 @@ None.
     
 **Thursday, November 10, 2022 9:00am MT**    
 
+Agenda: Units and magnitudes
+

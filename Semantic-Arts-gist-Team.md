@@ -4,6 +4,8 @@
 * [Dave McComb](https://github.com/mkumba)
 * [Doug Beeson](https://github.com/turingtest37)
 * [Dylan Abney](https://github.com/dylan-sa)
+* Heather Moore
+* Irina Filitovich
 * [Jamie Gulden](https://github.com/Jamie-SA)
 * [Jess Singer](https://github.com/JessSing)
 * [Justin Dowdy](https://github.com/justin2004)

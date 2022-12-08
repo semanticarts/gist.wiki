@@ -39,7 +39,7 @@ None.
 
 ## New Action Items   
 
-None.
+* [Michael](https://github.com/uschold) to submit PR for his proposed units and magnitudes changes.
   
 
 ## Next Meeting   

@@ -47,5 +47,5 @@ None.
 
 **Thursday, December 22, 2022, 9:00am MT**    
   
-Agenda: Triaging issues. Units and magnitudes discussion will be postponed to a subsequent meeting.
+Agenda: Issue triage. Units and magnitudes discussion will be postponed to a subsequent meeting.
 

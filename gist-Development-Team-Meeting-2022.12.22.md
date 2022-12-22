@@ -14,7 +14,7 @@ lopment Team Meeting 2022-12-22
 * [Phil Blackwood](https://github.com/philblackwood)
 * [Rebecca Younes](https://github.com/rjyounes)
 * [Steven Chalem](https://github.com/stevenchalem)
-* 
+
 ## Agenda and Notes
 
 **Review action items from previous meetings**

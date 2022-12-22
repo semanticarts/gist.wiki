@@ -1,4 +1,4 @@
-lopment Team Meeting 2022-12-22
+Last meeting of 2022!
 
 ## Attending
 

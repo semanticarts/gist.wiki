@@ -17,11 +17,11 @@ Last meeting of 2022!
 
 ## Agenda and Notes
 
-**Review action items from previous meetings**
+* **Review action items from previous meetings**
   * [Michael](https://github.com/uschold)  to submit [PR](https://github.com/semanticarts/gist/pull/784) for his proposed units and magnitudes changes. 
-	  * Ready for preliminary review but still in progress.
+    * Ready for preliminary review but still in progress.
     
-**Discussion topics**   
+* **Discussion topics**   
   * Upcoming releases:
     * 11.2.0 - January 2023
     * 12.0.0 (units of measure and magnitudes) - March/April 2023

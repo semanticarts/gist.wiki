@@ -1,5 +1,5 @@
 * [Boris Iordanov](https://github.com/bolerio)
-* [Colton Glasgow]()
+* [Colton Glasgow](https://github.com/coltonglasgow)
 * [Dalia Dahleh](https://github.com/daliadahleh)
 * [Dan Carey](https://github.com/DanCarey404)
 * [Dave McComb](https://github.com/mkumba)

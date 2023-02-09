@@ -1,5 +1,4 @@
 * [Boris Iordanov](https://github.com/bolerio)
-* [Colton Glasgow](https://github.com/coltonglasgow)
 * [Dalia Dahleh](https://github.com/daliadahleh)
 * [Dan Carey](https://github.com/DanCarey404)
 * [Dave McComb](https://github.com/mkumba)
@@ -7,6 +6,7 @@
 * [Dylan Abney](https://github.com/dylan-sa)
 * [Heather Moore](https://github.com/hmoore-sa)
 * [Irina Filitovich](https://github.com/irinafilitovich)
+* [Katie Chastain](https://github.com/kchastain703)
 * [Jamie Gulden](https://github.com/Jamie-SA)
 * [Jess Singer](https://github.com/JessSing)
 * [Jim Delany](https://github.com/jtdelany58)

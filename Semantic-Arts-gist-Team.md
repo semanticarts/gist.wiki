@@ -1,6 +1,7 @@
 * [Boris Iordanov](https://github.com/bolerio)
 * [Dalia Dahleh](https://github.com/daliadahleh)
 * [Dan Carey](https://github.com/DanCarey404)
+* [Daniel Hadad (https://github.com/DanielHadad)
 * [Dave McComb](https://github.com/mkumba)
 * [Doug Beeson](https://github.com/turingtest37)
 * [Dylan Abney](https://github.com/dylan-sa)

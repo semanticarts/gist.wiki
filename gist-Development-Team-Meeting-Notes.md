@@ -1,7 +1,7 @@
 The [Semantic Arts gist Team](https://github.com/semanticarts/gist/wiki/Semantic-Arts-gist-Team) meets twice monthly to review and triage issues and plan releases. See the gist [Change and Release Management documentation](https://github.com/semanticarts/gist/blob/develop/docs/ChangeAndReleaseManagement.md) for details.
 
-  * [2023-04-27](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2023.04-27)
-  * [2023-04-13](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2023.04-13)
+  * [2023-04-27](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2023.04.27)
+  * [2023-04-13](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2023.04.13)
   * [2023-03-23](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2023.03.23)
   * [2023-02-09](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2023.02.09)
   * [2023-01-12](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2023.01.12)

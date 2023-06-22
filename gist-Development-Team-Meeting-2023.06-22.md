@@ -15,7 +15,7 @@
 
 ## Issues Reviewed
 
-* Issue #883: Namespace and ontology IRIs](https://github.com/semanticarts/gist/issues/883) and a few issues spawned off of this one.
+* [Issue #883: Namespace and ontology IRIs](https://github.com/semanticarts/gist/issues/883) and a few issues spawned off of this one.
 
 ## New Action Items
 

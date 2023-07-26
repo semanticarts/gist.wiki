@@ -1,8 +1,7 @@
 ## Issues for Review
  
-* [Issue #809: `occupiesGeographically`](https://github.com/semanticarts/gist/issues/809)
-* [Issue #926: Content negotiation when requesting the ontology IRI with HTML accept header](https://github.com/semanticarts/gist/issues/926)
-* [Issue #916: Explicit `owl:Thing` type assertions](https://github.com/semanticarts/gist/issues/916)
-* [Issue #775: Terms missing `rdfs:isDefinedBy`](https://github.com/semanticarts/gist/issues/775)
-* [Issue #658: `github.io` site](https://github.com/semanticarts/gist/issues/658)
+* [Issue #809: occupiesGeographically and occupiesGeographicallyPermanently](https://github.com/semanticarts/gist/issues/809) (continued from previous meeting)
+* [Issue #556: Rename gist instances to use our naming convention](https://github.com/semanticarts/gist/issues/556)
+* A set of pre-commit hook issues: [#838](https://github.com/semanticarts/gist/issues/883), [#848](https://github.com/semanticarts/gist/issues/848), [#890](https://github.com/semanticarts/gist/issues/556), [#891](https://github.com/semanticarts/gist/issues/891), [#906](https://github.com/semanticarts/gist/issues/906)
+* Issues relating to gist:isCharacterizedAs: [#820](https://github.com/semanticarts/gist/issues/820) (remove it), [#677](https://github.com/semanticarts/gist/issues/667) (remove domain)
   

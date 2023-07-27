@@ -1,7 +1,5 @@
 
   
-# gist Development Team Meeting 2023-07-27  
-  
 
 ## Agenda and Notes  
   

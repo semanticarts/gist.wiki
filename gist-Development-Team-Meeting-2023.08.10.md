@@ -1,0 +1,39 @@
+
+  
+
+## Agenda and Notes  
+  
+
+*  **Review action items from previous meetings**    
+None.
+    
+*  **Discussion topics**  
+
+
+*  **Working group status updates**  
+
+* **Issues and PRs to review**
+  * [PR #941: occupiesGeographicall property removal](https://github.com/semanticarts/gist/pull/941)
+  * Issues relating to `gist:isCharacterizedAs`: [#829 (remove it)](https://github.com/semanticarts/gist/issues/829) , [#677 (remove domain)]((https://github.com/semanticarts/gist/issues/677).
+  * [Issue #849 `hasMember domainIncludes Collection`](https://github.com/semanticarts/gist/issues/849).
+  * [Issue #897 Should `owl:imports` reference versioned or unversioned ontology IRIs?](https://github.com/semanticarts/gist/issues/897).
+
+## Pull Requests Reviewed  
+
+
+
+ 
+## Issues Reviewed  
+
+
+  
+
+## New Action Items  
+
+
+
+## Next Meeting  
+  
+**Thursday, August  24, 2023, 9:00am MT**  
+  
+

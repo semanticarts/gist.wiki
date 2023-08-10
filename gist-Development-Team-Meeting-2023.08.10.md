@@ -9,7 +9,7 @@ None.
 *  **Discussion topics**  
    * Any volunteers for this task: review old issues in chronological order and cull those that are no longer relevant (probably a lot).
      * Michael and Peter volunteered to work on it together. Created [issue #949](https://github.com/semanticarts/gist/pull/949).
-    * Should changes in reasoning that "no one cares about" be a major or minor release?
+     * Should changes in reasoning that "no one cares about" be a major or minor release?
 	    * Mark/Rebecca: Major
 	    * Mark: bug fixes are patch changes regardless of reasoning changes
 	    * Michael: Our new approach creates inconvenience in having to address the issue twice

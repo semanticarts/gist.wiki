@@ -11,7 +11,6 @@
 * [Jamie Gulden](https://github.com/Jamie-SA)
 * [Jess Singer](https://github.com/JessSing)
 * [Jim Delany](https://github.com/jtdelany58)
-* [Justin Dowdy](https://github.com/justin2004)
 * [Mark Wallace](https://github.com/marksem)
 * [Michael Uschold](https://github.com/uschold)
 * [Peter Winstanley](https://github.com/pwin)

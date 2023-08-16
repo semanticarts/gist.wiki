@@ -8,7 +8,7 @@ None.
     
 *  **Discussion topics**  
    * Any volunteers for this task: review old issues in chronological order and cull those that are no longer relevant (probably a lot).
-     * Michael and Peter volunteered to work on it together. Created [issue #949](https://github.com/semanticarts/gist/pull/949).
+     * Michael and Peter volunteered to work on it together. Created [issue #949](https://github.com/semanticarts/gist/issues/949).
      * Should changes in reasoning that "no one cares about" be a major or minor release?
 	    * Mark/Rebecca: Major
 	    * Mark: bug fixes are patch changes regardless of reasoning changes
@@ -39,7 +39,7 @@ None.
 * Issues relating to `gist:isCharacterizedAs`: [#820](https://github.com/semanticarts/gist/issues/820) and [#677](https://github.com/semanticarts/gist/issues/677).
 
 ## New Action Items  
-None.
+* Michael and Peter volunteered to work on [issue #949](https://github.com/semanticarts/gist/issues/949) to cull outdated issues from the repository.
 
 
 ## Next Meeting  

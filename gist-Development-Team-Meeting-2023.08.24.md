@@ -18,7 +18,7 @@ None.
     *  [#636](https://github.com/semanticarts/gist/issues/636)
     * [#838](https://github.com/semanticarts/gist/issues/838)
     * [#848](https://github.com/semanticarts/gist/issues/848)
-    * [#890](https://github.com/semanticarts/gist/issues/556) 
+    * [#890](https://github.com/semanticarts/gist/issues/890) 
     * [#891](https://github.com/semanticarts/gist/issues/891) 
     * [#906](https://github.com/semanticarts/gist/issues/906)
     * [#932](https://github.com/semanticarts/gist/issues/932)

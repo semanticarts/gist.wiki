@@ -12,7 +12,7 @@
 * [Jess Singer](https://github.com/JessSing)
 * [Jim Delany](https://github.com/jtdelany58)
 * [Mark Wallace](https://github.com/marksem)
-* [Michael Uschold](https://github.com/uschold)
+* [Michael Uschold](https://github.com/uscholdm)
 * [Peter Winstanley](https://github.com/pwin)
 * [Phil Blackwood](https://github.com/philblackwood)
 * [Rebecca Younes](https://github.com/rjyounes)

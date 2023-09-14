@@ -1,4 +1,5 @@
 
+
 ## Agenda and Notes  
   
 *  **Review action items from previous meetings**    
@@ -8,7 +9,10 @@ None.
 
 *  **Working group status updates**  
     * **Units and magnitudes:** 
-    * Status update on [#949: Cull outdated issues from the repository](https://github.com/semanticarts/gist/issues/849) (Michael, Peter, Jim).
+	    * Michael, Phil, Jamie, Doug, Dave
+	    * Getting close to an agreement, but there will still be a lot of work to do afterwards
+	    * Meetings are continuing
+    * Status update on [#949: Cull outdated issues from the repository](https://github.com/semanticarts/gist/issues/849) (Michael, Peter, Jim)
 
 * **Issues and PRs to review**
 
@@ -18,13 +22,20 @@ None.
   * [Issue #878: Drop end date restriction on `TemporalRelation`](https://github.com/semanticarts/gist/issues/878)
   * [Issue #925: Add restrictions to `TimeInterval`](https://github.com/semanticarts/gist/issues/925)
   * [Issue #925: Link `Event` to `TimeInterval`](https://github.com/semanticarts/gist/issues/950)
-  * No planned dates on `TimeInterval`? (can't find issue that mentioned this)
   
 
 ## Pull Requests Reviewed  
 
  
 ## Issues Reviewed  
+
+* [Issue #874: `idText` property](https://github.com/semanticarts/gist/issues/874) (continue discussion from last meeting)
+* Time intervals and temporal relations
+  * [Issue #478: Rename `TemporalRelation` to `TemporalRelationship`](https://github.com/semanticarts/gist/issues/478)
+  * [Issue #878: Drop end date restriction on `TemporalRelation`](https://github.com/semanticarts/gist/issues/878)
+  * [Issue #925: Add restrictions to `TimeInterval`](https://github.com/semanticarts/gist/issues/925)
+  * [Issue #925: Link `Event` to `TimeInterval`](https://github.com/semanticarts/gist/issues/950)
+  
 
 ## New Action Items  
 

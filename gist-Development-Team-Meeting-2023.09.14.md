@@ -9,9 +9,10 @@ None.
 
 *  **Working group status updates**  
     * **Units and magnitudes:** 
-	    * Michael, Phil, Jamie, Doug, Dave
-	    * Getting close to an agreement, but there will still be a lot of work to do afterwards
-	    * Meetings are continuing
+	    * Team is Michael, Phil, Jamie, Doug, Dave
+            * Dave hosted two sessions with a slightly larger group, and suggested one more session with him is needed.
+	    * Getting close to an agreement, but there will be a lot of implementation work to follow.
+	    * Meetings are continuing.
     * Status update on [#949: Cull outdated issues from the repository](https://github.com/semanticarts/gist/issues/849) (Michael, Peter, Jim)
 
 * **Issues and PRs to review**

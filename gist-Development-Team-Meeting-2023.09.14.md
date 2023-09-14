@@ -25,7 +25,7 @@ None.
   
 
 ## Pull Requests Reviewed  
-
+None.
  
 ## Issues Reviewed  
 
@@ -38,7 +38,7 @@ None.
   
 
 ## New Action Items  
-
+None.
 
 
 ## Next Meeting  

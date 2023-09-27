@@ -35,7 +35,7 @@ None.
   * [Issue #478: Rename `TemporalRelation` to `TemporalRelationship`](https://github.com/semanticarts/gist/issues/478)
   * [Issue #878: Drop end date restriction on `TemporalRelation`](https://github.com/semanticarts/gist/issues/878)
   * [Issue #925: Add restrictions to `TimeInterval`](https://github.com/semanticarts/gist/issues/925)
-  * [Issue #925: Link `Event` to `TimeInterval`](https://github.com/semanticarts/gist/issues/950)
+  * [Issue #950: Link `Event` to `TimeInterval`](https://github.com/semanticarts/gist/issues/950)
   
 
 ## New Action Items  

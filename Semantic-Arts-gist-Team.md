@@ -5,7 +5,6 @@
 * [Dave McComb](https://github.com/mkumba)
 * [Doug Beeson](https://github.com/turingtest37)
 * [Dylan Abney](https://github.com/dylan-sa)
-* [Heather Moore](https://github.com/hmoore-sa)
 * [Irina Filitovich](https://github.com/irinafilitovich)
 * [Katie Chastain](https://github.com/kchastain703)
 * [Jamie Gulden](https://github.com/Jamie-SA)

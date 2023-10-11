@@ -7,7 +7,8 @@
 None.  
     
 *  **Discussion topics**    
-  
+   * Next release
+
 *  **Working group status updates**    
    * **Units and magnitudes:**    
      * Michael, Phil, Jamie, Dave  

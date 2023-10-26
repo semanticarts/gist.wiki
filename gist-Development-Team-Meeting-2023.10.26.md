@@ -10,7 +10,7 @@ None.
     * Next release - need to check to see if we have enough changes to warrant a release in the near future.
     * Proposal for fast-tracking some small issues
       * Example: [Issue 607: Definition of `gist:isRecognizedBy`](https://github.com/semanticarts/gist/issues/607)
-    * Submodule for common functionality in SA repos (gist, sub-gists, clients, other (e.g., versioning and operators) - @coltonglasgow
+    * Submodule for common functionality in SA repos (gist, sub-gists, clients, other (e.g., versioning and operators) - [@coltonglasgow](https://github.com/orgs/semanticarts/people/coltonglasgow)
     
 *  **Working group status updates**    
    * **Units and magnitudes:**    

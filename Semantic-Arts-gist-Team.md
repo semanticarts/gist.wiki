@@ -1,4 +1,5 @@
 * [Boris Pelakh](https://github.com/sa-bpelakh)
+* [Colton Glasgow](https://github.com/coltonglasgow)
 * [Dalia Dahleh](https://github.com/daliadahleh)
 * [Dan Carey](https://github.com/DanCarey404)
 * [Daniel Hadad](https://github.com/DanielHadad)

@@ -17,15 +17,15 @@
    * **Addresses and Locations** (Rebecca, Michael, Dan, Dylan, Peter)
 	   * Initial meeting scheduled for next week
 
-   * **Issues and PRs to review**  
+ * **Issues and PRs to review**  
 
-  * [Issue #771: Date predicates that are neither start nor end](https://github.com/semanticarts/gist/issues/771)  - will not review - waiting for input from Dave
-  * [Issue #831: Hypothetical Events](https://github.com/semanticarts/gist/issues/831) - we had extensive discussion, did we reach any conclusion?
-  * IoT issues: [#729: Create separate IOT ontology](https://github.com/semanticarts/gist/issues/729) and [#462: Remove sensor-related terms](https://github.com/semanticarts/gist/issues/462)
-  * [#Issue 385: Drop `gist:Artifact`](https://github.com/semanticarts/gist/issues/385)
-  * [Issue #904: Put ontologies in an ontologies folder](https://github.com/semanticarts/gist/issues/904)  
-  * [Issue #898: Remove default prefix](https://github.com/semanticarts/gist/issues/898)
-  * [Issue #899: Expand domain (and range?) of `governs`](https://github.com/semanticarts/gist/issues/899)
+   * [Issue #771: Date predicates that are neither start nor end](https://github.com/semanticarts/gist/issues/771)  - will not review - waiting for input from Dave
+   * [Issue #831: Hypothetical Events](https://github.com/semanticarts/gist/issues/831) - we had extensive discussion, did we reach any conclusion?
+    * IoT issues: [#729: Create separate IOT ontology](https://github.com/semanticarts/gist/issues/729) and [#462: Remove sensor-related terms](https://github.com/semanticarts/gist/issues/462)
+    * [#Issue 385: Drop `gist:Artifact`](https://github.com/semanticarts/gist/issues/385)
+    * [Issue #904: Put ontologies in an ontologies folder](https://github.com/semanticarts/gist/issues/904)  
+    * [Issue #898: Remove default prefix](https://github.com/semanticarts/gist/issues/898)
+    * [Issue #899: Expand domain (and range?) of `governs`](https://github.com/semanticarts/gist/issues/899)
 
 ## Pull Requests Reviewed   
 None.

@@ -33,7 +33,7 @@
 
 *  **Working group status updates**    
    * **Units and magnitudes**  (Dave, Phil, Michael, Jamie)  
-	   * Dave has sent a recommendation to the inner circle, the outer circle, and the outer outer circle. After comments have been reviewed the proposal will be presented to the full team.
+	   * Dave has sent a recommendation to interested ontologists. After comments have been reviewed the proposal will be presented to the full team.
    * **Addresses and Locations** (Rebecca, Michael, Dan, Dylan, Peter)
 	   * Had one meeting, lots of discussion on virtual locations and addresses, meeting again at the end of January.
 

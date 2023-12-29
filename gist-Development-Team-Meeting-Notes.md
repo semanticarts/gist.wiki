@@ -1,5 +1,9 @@
 The [Semantic Arts gist Team](https://github.com/semanticarts/gist/wiki/Semantic-Arts-gist-Team) meets twice monthly to review and triage issues and plan releases. See the gist [Change and Release Management documentation](https://github.com/semanticarts/gist/blob/develop/docs/ChangeAndReleaseManagement.md) for details.
 
+### 2024
+  * [2024-01-11](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2024.01.11)
+
+### 2023
   * [2023-12-28](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2023.12.28)
   * [2023-12-14](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2023.12.14)
   * [2023-11-09](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2023.11.09)
@@ -19,6 +23,8 @@ The [Semantic Arts gist Team](https://github.com/semanticarts/gist/wiki/Semantic
   * [2023-03-23](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2023.03.23)
   * [2023-02-09](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2023.02.09)
   * [2023-01-12](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2023.01.12)
+
+### 2022
   * [2022-12-22](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2022.12.22)
   * [2022-12-08](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2022.12.08)
   * [2022-11-10](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2022.11.10)
@@ -41,6 +47,8 @@ The [Semantic Arts gist Team](https://github.com/semanticarts/gist/wiki/Semantic
   * [2022-02-10](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2022.02.10)
   * [2022-01-27](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2022.01.27)
   * [2022-01-13](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2022.01.13)
+
+### 2021
   * [2021-12-16](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2021.12.16)
   * [2021-12-09](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2021.12.09)
   * [2021-11-11](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2021.11.11)

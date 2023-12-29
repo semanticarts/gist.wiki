@@ -45,9 +45,8 @@ None.
 * [Issue #899: Domain and range of `gist:isGovernedBy`](https://github.com/semanticarts/gist/issues/899)
 * [Issue #875: Define class `gist:DataSet`](https://github.com/semanticarts/gist/issues/875)
 * [Issue #940: Definition of `gist:hasPhysicalLocation`](https://github.com/semanticarts/gist/issues/940)
-* New issues (Mark will add to GitHub):
-  * Define predicate `gist:releaseDateTime` and use it on the ontology.
-  * Use change notes to record history on each individual term in the ontology.
+* [Issue #1018: Track history of gist concepts](https://github.com/semanticarts/gist/issues/1018)
+* [Issue #1017: Specify ontology release date](https://github.com/semanticarts/gist/issues/1017)
 
 ## New Action Items   
 None.

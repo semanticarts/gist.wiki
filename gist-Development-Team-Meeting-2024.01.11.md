@@ -8,9 +8,9 @@ None.
     * Finalize 12.1.0 release
         * Infrastructure issues moved to [new project](https://github.com/orgs/semanticarts/projects/31) since generally not release-related.
         * Schedule
-	        * Final slate of issues: Jan 25
-	        * Implementation complete: Feb 9
-	        * Target release date: Feb 16  
+	        * Final slate of issues: Jan 11
+	        * Implementation complete: Jan 25
+	        * Target release date: Feb 2  
 	    * See [Issues and PRs to review](#issues-and-prs-to-review)
 	    * Need a release manager
 
@@ -39,5 +39,5 @@ None.
  
 ## Next Meeting   
     
-**Thursday, February 8, 2024, 9:00am MT**    
+**Thursday, January 25, 2024, 9:00am MT**    
     

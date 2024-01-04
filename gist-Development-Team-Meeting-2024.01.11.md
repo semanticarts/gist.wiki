@@ -18,7 +18,7 @@ None.
    * **Units and magnitudes**  (Dave, Phil, Michael, Jamie)  
 
    * **Addresses and Locations** (Rebecca, Michael, Dan, Dylan, Peter)
-     * No update, will reconvene early February.
+     * No update; will reconvene early February.
 
  * **Issues and PRs to review**  
 	 * High priority:

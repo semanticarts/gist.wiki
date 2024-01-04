@@ -1,7 +1,7 @@
 
 ## Agenda and Notes   
     
-*  **Review action items from previous meetings**    
+*  **Review action items from previous meeting**    
 None.
 
 *  **Discussion topics**    
@@ -12,12 +12,13 @@ None.
 	        * Implementation complete: Feb 9
 	        * Target release date: Feb 16  
 	    * See [Issues and PRs to review](#issues-and-prs-to-review)
-	    * Need a release manager
+	    * **Need a release manager**
 
 *  **Working group status updates**    
    * **Units and magnitudes**  (Dave, Phil, Michael, Jamie)  
 
    * **Addresses and Locations** (Rebecca, Michael, Dan, Dylan, Peter)
+     * No update, will reconvene early February.
 
  * **Issues and PRs to review**  
 	 * High priority:

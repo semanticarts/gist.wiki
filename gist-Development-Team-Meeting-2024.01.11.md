@@ -22,7 +22,7 @@ None.
 
  * **Issues and PRs to review**  
 	 * High priority:
-       * [Issue #1001: Remove SHACL terms to remain DL-compliant](https://github.com/semanticarts/gist/issues/1001) - Decision on this is a prerequisite for a release.
+       * [Issue #1001: Remove SHACL terms for DL compliance](https://github.com/semanticarts/gist/issues/1001) - Decision on this is a prerequisite for a release.
        * [Issue #992: Symbol predicates for HTML and Unicode](https://github.com/semanticarts/gist/issues/992) - This is high priority because we have changed the names of these predicates. Rather than a two-step process of name change and then deprecation/deletion, it's preferable to deprecate now if we are going to do it.
    * Annotations: Issues [#396](https://github.com/semanticarts/gist/issues/396), [#978](https://github.com/semanticarts/gist/issues/978), [#607](https://github.com/semanticarts/gist/issues/607), [#1015](https://github.com/semanticarts/gist/issues/1015).
    * If time:

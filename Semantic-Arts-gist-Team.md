@@ -10,7 +10,6 @@
 * [Katie Chastain](https://github.com/kchastain703)
 * [Jamie Gulden](https://github.com/Jamie-SA)
 * [Jess Singer](https://github.com/JessSing)
-* [Jim Delany](https://github.com/jtdelany58)
 * [Mark Wallace](https://github.com/marksem)
 * [Michael Uschold](https://github.com/uscholdm)
 * [Peter Winstanley](https://github.com/pwin)

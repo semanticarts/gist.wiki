@@ -38,12 +38,13 @@ None.
      * [Issue #973: Definition of `PATCH` version](https://github.com/semanticarts/gist/issues/973)
 
 ## Pull Requests Reviewed   
-
+None.
 
 ## Issues Reviewed   
-
+See above.
 
 ## New Action Items   
+None.
 
  
 ## Next Meeting   

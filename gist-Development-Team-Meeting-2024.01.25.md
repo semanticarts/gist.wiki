@@ -15,7 +15,7 @@ None.
 
 *  **Working group status updates**    
    * **Units and magnitudes**  (Dave, Phil, Michael, Jamie)  
-     *   Dave will do a session (at summit?)
+     *   Dave will do an SA-internal session 
 
    * **Addresses and Locations** (Rebecca, Michael, Dan, Dylan, Peter)
      * No update; will reconvene early February.

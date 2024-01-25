@@ -21,7 +21,7 @@ None.
      * No update; will reconvene early February.
 
  * **Review [project board](https://github.com/orgs/semanticarts/projects/30/views/2)**  
-   * Finalizing the issues and PRs is doable according to the above timeline.
+   * Finalizing the issues and PRs is doable according to the above timeline. Release can be expected on or around Feb. 16.
 
  
 ## Next Meeting   

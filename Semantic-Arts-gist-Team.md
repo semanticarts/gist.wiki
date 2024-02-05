@@ -1,3 +1,4 @@
+* [Brett Heffelfinger](https://github.com/orgs/semanticarts/people/brett-heffelfinger)
 * [Boris Pelakh](https://github.com/sa-bpelakh)
 * [Colton Glasgow](https://github.com/coltonglasgow)
 * [Dalia Dahleh](https://github.com/daliadahleh)

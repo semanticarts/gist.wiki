@@ -1,5 +1,4 @@
 
-# gist Development Team Meeting 2024-02-08
 
 ## Agenda and Notes   
     

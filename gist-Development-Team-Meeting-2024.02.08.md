@@ -1,4 +1,6 @@
 
+# gist Development Team Meeting 2024-02-08
+
 ## Agenda and Notes   
     
 *  **Review action items from previous meeting**    
@@ -17,22 +19,23 @@ None.
 		    * In draft: [#982](https://github.com/semanticarts/gist/pull/982)
 	
 
-*  **Working group status updates**    
-   * **Units and magnitudes**  (Dave, Phil, Michael, Jamie)  
-* Dave: Ready to go but don't know if implementation has been completed. Shouldn't try to implement specification functionality, but we can go ahead with everything else.
-* Open questions - will vote on these at Summit
-	* Is Magnitude the extended or "clean" version, and what do we call the other one?
-	* How many and which namespaces? (gist:, gistd:?)
-* To do for release:
-	* Need migration scripts (mostly done)
-	* Narrative documentation of the changes, how users can adapt, etc. (we'll also have a gist forum on this)
-* To do later (not necessarily with ontology rollout)
-	* Create reference database of units available for public consumption (over 1K) - based on QUDT
-	* Another reference database of the most common aspects
-	* gistd: namespace?
+* **Working group status updates**    
 
-* **Addresses and Locations** (Rebecca, Michael, Dan, Dylan, Peter)
-	* Will add to 13.0.0
+  * **Units and magnitudes**  (Dave, Phil, Michael, Jamie)  
+    * Dave: Ready to go but don't know if implementation has been completed. Shouldn't try to implement specification functionality, but we can go ahead with everything else.
+    * Open questions - will vote on these at Summit
+      * Is Magnitude the extended or "clean" version, and what do we call the other one?
+      * How many and which namespaces? (gist:, gistd:?)
+    * To do for release:
+      * Need migration scripts (mostly done)
+      * Narrative documentation of the changes, how users can adapt, etc. (we'll also have a gist forum on this)
+    * To do later (not necessarily with ontology rollout)
+      * Create reference database of units available for public consumption (over 1K) - based on QUDT
+      * Another reference database of the most common aspects
+      * gistd: namespace?
+
+  * **Addresses and Locations** (Rebecca, Michael, Dan, Dylan, Peter)
+    * Will add to 13.0.0.
 	
 * **Triage issues for 12.2.0**
 	* [Project board](https://github.com/orgs/semanticarts/projects/31)
@@ -52,8 +55,8 @@ None.
 
 ## New Action Items  
 
-* Rebecca: add issues to gist13 project and assign to Phil.
-* Katie: Check with Boris on status of [PR #982: Versioning ontology implementation](https://github.com/semanticarts/gist/pull/982) and move to `12.2.0` release if necessary.
+* Rebecca: add issues to [gist `13.0.0`project](https://github.com/orgs/semanticarts/projects/27) and assign to Phil.
+* Katie: Check with Boris on status of [PR #982: Versioning ontology implementation](https://github.com/semanticarts/gist/pull/982) and move to [`gist 12.2.0 `project](https://github.com/orgs/semanticarts/projects/31) if necessary.
 
 
 ## Next Meeting   

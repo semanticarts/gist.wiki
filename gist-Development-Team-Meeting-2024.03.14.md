@@ -32,11 +32,11 @@
 	 * [Implement versioning ontology](https://github.com/semanticarts/gist/pull/982) (Boris)
 	
 * **Triage issues for 13.0.0**
-	* [`13.0.0`project board](https://github.com/orgs/semanticarts/projects/27). Focus on major changes currently in triage:
+	* [`13.0.0` project board](https://github.com/orgs/semanticarts/projects/27). Focus on major changes currently in triage:
 	  * [Issue #1046: Restrictions pulled out of `12.1.0`](https://github.com/semanticarts/gist/issues/1046). PRs already exist, they just need to be restored. Assignee needed.
 	  * [Issue #963: Remove domain from `numericValue`](https://github.com/semanticarts/gist/issues/963)
 	  * [Issue #899: Remove domain and range from `isGovernedBy`](https://github.com/semanticarts/gist/issues/899)
-	  * [Issue #729: Move IoT terms to new ontology](https://github.com/semanticarts/gist/issues/729)
+	  * [Issue #462: Remove IoT terms from gistCore](https://github.com/semanticarts/gist/issues/462)
 	  * [Issue #385: Delete `Artifact`](https://github.com/semanticarts/gist/issues/385)
 	  * [Issue #1043: Make `uniqueText` a subclass of `containedText`](https://github.com/semanticarts/gist/issues/1043)
 	  * [Issue #1061: Consider restriction on `Text`](https://github.com/semanticarts/gist/issues/1061)

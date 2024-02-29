@@ -6,7 +6,7 @@
 * Katie: Check with Boris on status of [PR #982: Versioning ontology implementation](https://github.com/semanticarts/gist/pull/982) and move to [`gist 12.2.0 `project](https://github.com/orgs/semanticarts/projects/31) if necessary. DONE
 
 *  **Discussion topics** 
-	* Released `12.1.0` yesterday (Feb 28)  
+	* Released `12.1.0` on Feb 28
 	* Next gist release will be `13.0.0`. To include:
 		* New units and magnitudes model
 			* GitHub issues have been added and Phil is implementing.

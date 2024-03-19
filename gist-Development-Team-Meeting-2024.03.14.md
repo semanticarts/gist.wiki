@@ -38,8 +38,8 @@
   * [`13.0.0`project board](https://github.com/orgs/semanticarts/projects/27). Focus on issues related to the new units and measures model, and major changes currently in triage:
   * Unit and magnitude-related issues:
     * [Issue #1065: Expressing broader relationship](https://github.com/semanticarts/gist/issues/1065) - relates to aspect hierarchies which are closely tied to the new units and magnitudes model
-	  * [Issue #1066: hasStandardUnit](https://github.com/semanticarts/gist/issues/1066)
-	  * [Issue #1067: Reference data for common units](https://github.com/semanticarts/gist/issues/1067)
+    * [Issue #1066: hasStandardUnit](https://github.com/semanticarts/gist/issues/1066)
+    * [Issue #1067: Reference data for common units](https://github.com/semanticarts/gist/issues/1067)
   * Other major changes
     * [Issue #1063: Domain and range of `gist:allows`](https://github.com/semanticarts/gist/issues/1063)
     * [Issue #963: Remove domain from `numericValue`](https://github.com/semanticarts/gist/issues/963)
@@ -47,7 +47,7 @@
     * Move IoT and sensor-related terms out of gistCore and possibly into new ontology: [issues #729](https://github.com/semanticarts/gist/issues/729) and [#462](https://github.com/semanticarts/gist/issues/462): 
     * [Issue #944: Axioms on `hasFirstMember` and `OrderedMember`](https://github.com/semanticarts/gist/issues/944)
     * [Issue #385: Delete `gist:Artifact`](https://github.com/semanticarts/gist/issues/385)
-    * Issue #1026: Rewrite all restrictions based on newly defined best practices]((https://github.com/semanticarts/gist/issues/1026). See [internal Confluence page](https://semarts.atlassian.net/wiki/spaces/TRR/pages/2458615809/OWL+Restrictions+Best+Practices+and+Design+Patterns). In particular, remove `allValuesFrom`  and exact cardinalities from class equivalences and replace with `someValuesFrom`. Can also add subclass restrictions with the more precise restrictions.
+    * [Issue #1026: Rewrite all restrictions based on newly defined best practices](https://github.com/semanticarts/gist/issues/1026). See [internal Confluence page](https://semarts.atlassian.net/wiki/spaces/TRR/pages/2458615809/OWL+Restrictions+Best+Practices+and+Design+Patterns). In particular, remove `allValuesFrom`  and exact cardinalities from class equivalences and replace with `someValuesFrom`. Can also add subclass restrictions with the more precise restrictions.
 	  
 ## Issues Discussed
 * [Issue #1065: Expressing broader relationship](https://github.com/semanticarts/gist/issues/1065) 

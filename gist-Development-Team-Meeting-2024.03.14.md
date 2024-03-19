@@ -3,7 +3,7 @@
 ## Agenda and Notes   
     
 * **Review action items from previous meeting**    
-  * Rebecca: add issues to [gist `13.0.0`project](https://github.com/orgs/semanticarts/projects/27) and assign to Phil. DONE
+  * Rebecca: add issues to [gist `13.0.0` project](https://github.com/orgs/semanticarts/projects/27) and assign to Phil. DONE
 
 *  **Discussion topics** 
 	* Released `12.1.0` on Feb 28

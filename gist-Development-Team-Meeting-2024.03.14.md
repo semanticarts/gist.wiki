@@ -35,7 +35,7 @@
 	 * [Implement versioning ontology](https://github.com/semanticarts/gist/pull/982) (Boris)
 	
 * **Triage issues for 13.0.0**
-  * [`13.0.0`project board](https://github.com/orgs/semanticarts/projects/27). Focus on issues related to the new units and measures model, and major changes currently in triage:
+  * [`13.0.0` project board](https://github.com/orgs/semanticarts/projects/27). Focus on issues related to the new units and measures model, and major changes currently in triage:
   * Unit and magnitude-related issues:
     * [Issue #1065: Expressing broader relationship](https://github.com/semanticarts/gist/issues/1065) - relates to aspect hierarchies which are closely tied to the new units and magnitudes model
     * [Issue #1066: hasStandardUnit](https://github.com/semanticarts/gist/issues/1066)

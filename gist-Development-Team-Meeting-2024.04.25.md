@@ -3,7 +3,7 @@
 ## Agenda and Notes   
     
 * **Review action items from previous meeting**    
-* Rebecca to move all issues still In Triage at the end of this meeting to the [`gist 13.1.0` project](https://github.com/orgs/semanticarts/projects/51). DONE
+  * Rebecca to move all issues still In Triage at the end of this meeting to the [`gist 13.1.0` project](https://github.com/orgs/semanticarts/projects/51). DONE
 
 *  **Discussion topics** 
 	* Final review of release
@@ -23,14 +23,14 @@
   Dan: Finishing draft of user instructions to go with the release. OWL file ready for PR. Will have `AddresssUsageType` class but not instances. Instructions will provide suggested values. Presenting on next gist Forum.
       
     * **Infrastructure** (Colton leading, Boris, Jamie)
-* Integrate undefined concepts into bundling
-* Boris has a PR for subclass assertions
-* Will Boris finish implementation of versioning ontology
+      * Integrate undefined concepts into bundling
+      * Boris has a PR for subclass assertions
+      * Will Boris finish implementation of versioning ontology
 	* Michael: may need updates for magnitudes
 
-* **Triage [issues for 13.0.1](https://github.com/orgs/semanticarts/projects/51/views/1)**
-	   * [Issue #528: `isOfferOf`](https://github.com/semanticarts/gist/issues/528)
-	   * [Issue #374: Reference to `skos:Concept` in `gist:Category`](https://github.com/semanticarts/gist/issues/374)
+* Triage [issues for 13.0.1](https://github.com/orgs/semanticarts/projects/51/views/1)
+  * [Issue #528: `isOfferOf`](https://github.com/semanticarts/gist/issues/528)
+  * [Issue #374: Reference to `skos:Concept` in `gist:Category`](https://github.com/semanticarts/gist/issues/374)
 
 	  
 ## Issues Discussed

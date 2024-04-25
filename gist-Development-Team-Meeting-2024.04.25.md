@@ -39,6 +39,7 @@
 ## Action Items
 
 * Everyone: If you are not in favor of `isOfferOf` for [Issue #528: `isOfferOf`](https://github.com/semanticarts/gist/issues/528), bring a concrete proposal for another predicate, either new or existing.
+* Rebecca to create issue for migration scripts and assign to Colton.
 
 ## Next Meeting
 

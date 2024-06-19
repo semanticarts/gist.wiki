@@ -9,9 +9,9 @@ None.
 *  **Discussion topics** 
 	* Release status
 		* New schedule:
-			* All issues merged to `develop` by June 21
-			* Release on June 28
-                        * Finalize eBook on July 6 or sooner if possible
+		  * All issues merged to `develop` by June 21
+		  * Release on June 28
+                  * Finalize eBook on July 6 or sooner if possible
 	* Review [PRs](https://github.com/semanticarts/gist/pulls). To do (fixes or re-review):
 		* [Steven Chalem](https://github.com/stevenchalem): [#1102](https://github.com/semanticarts/gist/pull/1102) - update according to group decision recorded in comments.
 		* [Rebecca Younes](https://github.com/rjyounes): 

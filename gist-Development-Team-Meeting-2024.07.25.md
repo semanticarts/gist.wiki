@@ -22,7 +22,7 @@ None.
 ## Issues Reviewed
 * [Issue #1036: Public access to reference data for units and aspects](https://github.com/semanticarts/gist/issues/1036)
 * [Issue #385: Remove `Artifact`](https://github.com/semanticarts/gist/issues/385)
-* [Issue #1103: Membership and complex relationships](https://github.com/semanticarts/gist/issues/1103).
+* [Issue #1103: Membership and complex relationships](https://github.com/semanticarts/gist/issues/1103)
 	
 ## Next Meeting
 

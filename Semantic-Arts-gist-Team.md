@@ -5,6 +5,7 @@
 * [Dan Carey](https://github.com/DanCarey404)
 * [Daniel Hadad](https://github.com/DanielHadad)
 * [Dave McComb](https://github.com/mkumba)
+* [David Wallace](https://github.com/dwallace-SA)
 * [Doug Beeson](https://github.com/turingtest37)
 * [Dylan Abney](https://github.com/dylan-sa)
 * [Irina Filitovich](https://github.com/irinafilitovich)

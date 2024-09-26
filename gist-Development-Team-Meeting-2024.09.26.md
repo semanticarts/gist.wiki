@@ -25,7 +25,7 @@
   * [Issue #383: Use versioned IRIs in `rdfs:isDefinedBy`](https://github.com/semanticarts/gist/issues/383)
 
 ## Action Items
-* Michael and Phil have action items delineated in the issue: https://github.com/semanticarts/gist/issues/527#issuecomment-2377373859
+* Michael and Phil have action items on the `SpecEntry`/magnitude range topic delineated in the issue: https://github.com/semanticarts/gist/issues/527#issuecomment-2377373859.
 
 ## Next Meeting
 

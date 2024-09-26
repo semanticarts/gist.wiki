@@ -25,4 +25,4 @@ None.
 
 ## Next Meeting
 
-**Thursday, September 12, 2024, 9:00am MT**    
+**Thursday, September 26, 2024, 9:00am MT** (September 12 cancelled)

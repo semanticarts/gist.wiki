@@ -15,6 +15,7 @@
 * [Katie Chastain](https://github.com/kchastain703)
 * [Mark Wallace](https://github.com/marksem)
 * [Michael Uschold](https://github.com/uscholdm)
+* [Pel Olsen](https://github.com/pppelll)
 * [Peter Winstanley](https://github.com/pwin)
 * [Phil Blackwood](https://github.com/philblackwood)
 * [Rebecca Younes](https://github.com/rjyounes)

@@ -4,6 +4,7 @@
 * [Dalia Dahleh](https://github.com/daliadahleh)
 * [Dan Carey](https://github.com/DanCarey404)
 * [Daniel Hadad](https://github.com/DanielHadad)
+* [David Baker] (https://github.com/dbsemantic)
 * [Dave McComb](https://github.com/mkumba)
 * [David Wallace](https://github.com/dwallace-SA)
 * [Doug Beeson](https://github.com/turingtest37)

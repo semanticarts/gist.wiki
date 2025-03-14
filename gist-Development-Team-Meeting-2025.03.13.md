@@ -1,13 +1,12 @@
 
+# Agenda and Notes   
 
-## Agenda and Notes   
-* **Action items from last meeting** 
-  * None.
+## Action items from last meeting
+None.
 
-* **Discussion topics** 
-  * None.
+## Discussion topics
 
-* **[gist 14 Triage](https://github.com/orgs/semanticarts/projects/60/views/1)** 
+* [gist 14 Triage](https://github.com/orgs/semanticarts/projects/60/views/1)
 
   
 ## Issues Reviewed

@@ -6,6 +6,7 @@ None.
 
 ## Discussion topics 
 * gist Forum topics and volunteers
+* Role of periodic table
 * Review Dave's input on issues discussed last week:
   * [Issue #1192: Add class `Brand`](https://github.com/semanticarts/gist/issues/1192) 
   * [Issue #1193: Add class `ReferenceData`](https://github.com/semanticarts/gist/issues/1193)

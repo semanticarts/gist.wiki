@@ -4,7 +4,7 @@
 ## Action items from last meeting
 None.
 
-## Discussion topics 
+## Discussion Topics 
 * gist Forum topics and volunteers
 * Role of periodic table
 * Review Dave's input on issues discussed at [last meeting](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2025.03.13):

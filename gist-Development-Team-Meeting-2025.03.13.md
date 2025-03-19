@@ -4,7 +4,7 @@
 ## Action items from last meeting
 None.
 
-## Discussion topics
+## Discussion Topics
 
 * [gist 14 Triage](https://github.com/orgs/semanticarts/projects/60/views/1)
 

@@ -10,7 +10,6 @@ None.
 
   
 ## Issues Reviewed
-
   * [Issue #1192: Add class `Brand`](https://github.com/semanticarts/gist/issues/1192)
   * [Issue #1193: Add class `ReferenceData`](https://github.com/semanticarts/gist/issues/1193)
   * [Issue #1194: Composites, composables, and components](https://github.com/semanticarts/gist/issues/1194)

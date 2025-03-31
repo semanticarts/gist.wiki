@@ -16,7 +16,7 @@ None.
 
   
 ## Action Items
-
+None.
 
 ## Next Meeting
 

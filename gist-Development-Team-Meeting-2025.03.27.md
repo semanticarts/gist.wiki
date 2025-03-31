@@ -4,19 +4,14 @@
 ## Action items from last meeting
 None.
 
-## Discussion Topics 
-* gist Forum topics and volunteers
-* Role of periodic table
-* Review Dave's input on issues discussed at [last meeting](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2025.03.13):
-  * [Issue #1192: Add class `Brand`](https://github.com/semanticarts/gist/issues/1192) 
-  * [Issue #1193: Add class `ReferenceData`](https://github.com/semanticarts/gist/issues/1193)
-  * [Issue #1194: Composites, composables, and components](https://github.com/semanticarts/gist/issues/1194)
-  * [Issue #1196: Add class `GenerativeContent`](https://github.com/semanticarts/gist/issues/1196). 
+## Discussion topics 
+   * Review Dave's input on issues discussed at [last meeting](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2025.03.13)
 * [gist 14 Triage](https://github.com/orgs/semanticarts/projects/60/views/1) 
 
   
 ## Issues Reviewed
-
+* [Issue #1192: Add class `Brand`](https://github.com/semanticarts/gist/issues/1192). _Conclusion_: will add as an example to `gist:IntellectualProperty`, but will not add class.
+* [Issue #1194: Composites, composables, and components](https://github.com/semanticarts/gist/issues/1194). _Status_: Continue discussion at next meeting.
 
 
   

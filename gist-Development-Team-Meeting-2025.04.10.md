@@ -14,7 +14,7 @@ None.
   
 ## Issues Reviewed
 
-Refer to comment threads on issues for discussion points and conclusions.
+Refer to issue comments for discussion points and conclusions.
 
 * [Issue #1194: Composites, composables, and components](https://github.com/semanticarts/gist/issues/1194) 
 * [Issue #1200: Delete class `SchemaMetaData`](https://github.com/semanticarts/gist/issues/1200)

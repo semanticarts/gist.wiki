@@ -30,7 +30,7 @@ Refer to comment threads on issues for discussion points and conclusions.
 * [Issue #1200: Delete class `SchemaMetadata`](https://github.com/semanticarts/gist/issues/1200)
   
 ## Action Items
-
+None.
 
 ## Next Meeting
 

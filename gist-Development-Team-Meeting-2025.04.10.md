@@ -12,7 +12,7 @@ None.
 * [gist 14 Triage](https://github.com/orgs/semanticarts/projects/60/views/1) 
 
   
-## Issues Reviewed
+## Issues reviewed
 
 Refer to issue comments for discussion points and conclusions.
 
@@ -22,9 +22,9 @@ Refer to issue comments for discussion points and conclusions.
 
 
   
-## Action Items
+## Action items
 None.
 
-## Next Meeting
+## Next meeting
 
 **Thursday, April 24, 2025, 9:00am MT**    

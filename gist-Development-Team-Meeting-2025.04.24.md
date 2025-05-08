@@ -22,16 +22,16 @@ None.
 * [gist 14 Triage](https://github.com/orgs/semanticarts/projects/60/views/1) 
 
   
-## Issues Reviewed
+## Issues reviewed
 
 Refer to comment threads on issues for discussion points and conclusions.
 
 * [Issue #1193: Add class `ReferenceData`](https://github.com/semanticarts/gist/issues/1193)
 * [Issue #1200: Delete class `SchemaMetadata`](https://github.com/semanticarts/gist/issues/1200)
   
-## Action Items
+## Action items
 None.
 
-## Next Meeting
+## Next meeting
 
 **Thursday, May 13, 2025, 9:00am MT**    

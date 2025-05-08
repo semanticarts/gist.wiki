@@ -9,15 +9,15 @@ None.
 * [gist 14 Triage](https://github.com/orgs/semanticarts/projects/60/views/1) 
 
   
-## Issues Reviewed
+## Issues reviewed
 * [Issue #1192: Add class `Brand`](https://github.com/semanticarts/gist/issues/1192). _Conclusion_: will add as an example to `gist:IntellectualProperty`, but will not add class.
 * [Issue #1194: Composites, composables, and components](https://github.com/semanticarts/gist/issues/1194). _Status_: Continue discussion at next meeting.
 
 
   
-## Action Items
+## Action items
 None.
 
-## Next Meeting
+## Next meeting
 
 **Thursday, April 10, 2025, 9:00am MT**    

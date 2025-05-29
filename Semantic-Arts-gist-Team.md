@@ -13,7 +13,6 @@
 * [Jamie Gulden](https://github.com/Jamie-SA)
 * [Jess Singer](https://github.com/JessSing)
 * [Kate Studzinski](https://github.com/kstudzin)
-* [Katie Chastain](https://github.com/kchastain703)
 * [Mark Wallace](https://github.com/marksem)
 * [Michael Uschold](https://github.com/uscholdm)
 * [Pel Olson](https://github.com/pppelll)

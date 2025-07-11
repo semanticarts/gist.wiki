@@ -1,6 +1,3 @@
-
-
-
 # Agenda and Notes   
 
 ## Action Items From Last Meeting

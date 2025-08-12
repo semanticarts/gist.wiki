@@ -7,7 +7,7 @@
 None.
 
 ## Discussion Topics 
-* Assignments to [unassigned to do issues](https://github.com/orgs/semanticarts/projects/60/views/5)
+* Assignments to [unassigned to-do issues](https://github.com/orgs/semanticarts/projects/60/views/5)
 * Final [issues to triage](https://github.com/orgs/semanticarts/projects/60/views/3)
   * [Issue #800: Add predicate `isSpecifiedBy`](https://github.com/semanticarts/gist/issues/800)
     * We've agreed that we want this, the question is its scope: should it be limited to specifications or more general?

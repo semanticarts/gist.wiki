@@ -16,6 +16,7 @@
 * [Kate Studzinski](https://github.com/kstudzin)
 * [Mark Wallace](https://github.com/marksem)
 * [Michael Uschold](https://github.com/uscholdm)
+* [Nik Peltier](https://github.com/np-sa)
 * [Pel Olson](https://github.com/pppelll)
 * [Peter Winstanley](https://github.com/pwin)
 * [Phil Blackwood](https://github.com/philblackwood)

@@ -2,7 +2,7 @@ The [Semantic Arts gist Team](https://github.com/semanticarts/gist/wiki/Semantic
 
 ### 2025
   * [2025-08-25](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2025.08.25)
-  * [2025-08-11](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2025.08.12)
+  * [2025-08-11](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2025.08.11)
   * [2025-07-24](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2025.07.24)
   * [2025-07-10](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2025.07.10)
   * [2025-06-26](https://github.com/semanticarts/gist/wiki/gist-Development-Team-Meeting-2025.06.26)

@@ -24,3 +24,4 @@
 * [Ryan Hohimer](https://github.com/rhohimer) 
 * [Scott Looney](https://github.com/wslooney)
 * [Steven Chalem](https://github.com/stevenchalem)
+* [Will Mandel](https://github.com/willmandel)

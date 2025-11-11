@@ -17,7 +17,6 @@
 * [Mark Wallace](https://github.com/marksem)
 * [Michael Uschold](https://github.com/uscholdm)
 * [Pel Olson](https://github.com/pppelll)
-* [Peter Winstanley](https://github.com/pwin)
 * [Phil Blackwood](https://github.com/philblackwood)
 * [Rebecca Younes](https://github.com/rjyounes)
 * [Ryan Hohimer](https://github.com/rhohimer) 

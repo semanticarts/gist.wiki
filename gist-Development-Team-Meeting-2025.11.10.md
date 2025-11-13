@@ -19,6 +19,8 @@ Refer to comment threads on issues for discussion points and conclusions.
        
 ## Action Items
 * Rebecca to discuss estesparkgroup.org with JT
+* Rebecca to create branches to continue work on both the next minor (`14.1.0`) and next major (`15.0.0`) releases simultaneously.
+
 
 ## Next Meeting
 

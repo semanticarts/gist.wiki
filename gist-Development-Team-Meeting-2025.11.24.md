@@ -29,4 +29,4 @@
 # Next Meeting
 
 **Thursday, December 11, 2025, 9:00am MT**   
-(This instance moved from Monday, December 8, due to a conflict.)
+(Moved from Monday, December 8, due to a conflict.)

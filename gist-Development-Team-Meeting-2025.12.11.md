@@ -3,7 +3,7 @@
 
 
 # Agenda 
-* Action items from last meeeting
+* Action items from last meeting
    * Rebecca to call kickoff meeting of process workflow subgroup. DONE
 * [Triage of gist 14.1.0 issues](https://github.com/orgs/semanticarts/projects/90/views/1)
   * [Issue #1209: Simplify magnitude restrictions](https://github.com/semanticarts/gist/issues/1209)

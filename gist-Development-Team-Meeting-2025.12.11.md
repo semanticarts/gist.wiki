@@ -22,4 +22,4 @@ None.
 
 # Next Meeting
 
-**Monday, December 23, 2025, 9:00am MT**   
+**Monday, December 22, 2025, 9:00am MT**   

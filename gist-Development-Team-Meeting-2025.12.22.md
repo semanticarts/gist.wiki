@@ -21,4 +21,5 @@ None.
 
 # Next Meeting
 
-**Thursday, January 15, 2026, 9:00am MT**   
+**Thursday, January 15, 2026, 9:00am MT** 
+(Rescheduled from Monday, January 12.)  

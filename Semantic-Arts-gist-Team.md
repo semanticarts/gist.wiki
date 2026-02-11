@@ -16,7 +16,6 @@
 * [Kate Studzinski](https://github.com/kstudzin)
 * [Mark Wallace](https://github.com/marksem)
 * [Michael Uschold](https://github.com/uscholdm)
-* [Pel Olson](https://github.com/pppelll)
 * [Phil Blackwood](https://github.com/philblackwood)
 * [Rebecca Younes](https://github.com/rjyounes)
 * [Ryan Hohimer](https://github.com/rhohimer) 

@@ -13,6 +13,9 @@
 
 
 # Issues Reviewed
+
+Refer to comment threads on issues for discussion points and conclusions.
+
   * [Issue #1219: Define class `Industry`](https://github.com/semanticarts/gist/issues/1219)
   * [Issue #1368: Superclass of `GeoRoute`](https://github.com/semanticarts/gist/issues/1368)
   * [Issue #1019: Superclass of `Text`](https://github.com/semanticarts/gist/issues/1019)    

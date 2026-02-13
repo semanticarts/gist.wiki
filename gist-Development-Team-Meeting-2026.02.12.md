@@ -6,7 +6,7 @@
  * Next gist Forum: March 17 - gistPharma (Irina and Doug)
  * `14.1.0` release
    * Mid-April
-   * Release manager: Steven, Brett co-manager
+   * Release manager: Steven, Brett co-manager. Brett will take manager role for next release. 
 * Triage of gist [14.1.0](https://github.com/orgs/semanticarts/projects/90/views/1) and [15.0.0](https://github.com/orgs/semanticarts/projects/95/views/1) issues  
   * [Issue #1312: `Content`and `ContentExpression` examples](https://github.com/semanticarts/gist/issues/1312)
   * [Issue #1368: Rename `GeoLocation`](https://github.com/semanticarts/gist/issues/1368)

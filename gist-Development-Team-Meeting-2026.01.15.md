@@ -14,6 +14,9 @@
 
 
 # Issues Reviewed
+
+Refer to comment threads on issues for discussion points and conclusions.
+
   * Subclass materialization issues: 
     * [Issue #1263: Include full DL inferencing on build](https://github.com/semanticarts/gist/issues/1263)
     * [Issue #1346: Add inferences to gistCore rather than separate file](https://github.com/semanticarts/gist/issues/1346)

@@ -16,6 +16,9 @@
     * [Issue #1130: Additional media types](https://github.com/semanticarts/gist/issues/1130)
 		
 # Issues Reviewed
+
+Refer to comment threads on issues for discussion points and conclusions.
+
   * [Issue #693: Rename `isRecordedAt`](https://github.com/semanticarts/gist/issues/693)
   * [Issue #519: Restrictions on category subclasses](https://github.com/semanticarts/gist/issues/519)
   * [Issue #1379: Deprecate/Delete class `Language`](https://github.com/semanticarts/gist/issues/1379)

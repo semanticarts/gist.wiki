@@ -15,6 +15,9 @@
 * We decided to form a working group to develop a model of process workflows, to be either incorporated into gist or broken out into another gist extension. Members: Rebecca (chair), Doug, Ryan, Jamie, Cheryl. Came out of [issue #1370](https://github.com/semanticarts/gist/issues/1370), which in turn came out of the discussion of `Determination` in [issue #1260](https://github.com/semanticarts/gist/issues/1260).
 
 # Issues Reviewed
+
+Refer to comment threads on issues for discussion points and conclusions.
+
 * [Issue #1369: Remove `DeliverableSpecification`?](https://github.com/semanticarts/gist/issues/1369)
 * [Issue #1354: `ContractTerm`](https://github.com/semanticarts/gist/issues/1354)
 * [Issue #1260: Superclass of `Determination`](https://github.com/semanticarts/gist/issues/1260)

@@ -9,7 +9,7 @@
   * [Issue #1385: Restriction on `gist:ControlledVocabulary`](https://github.com/semanticarts/gist/issues/1385)
   * [Issue #1236: Definition of`gist:isUnderJurisdictionOf`](https://github.com/semanticarts/gist/issues/1236)
   * [Issue #1217: Definition of `hasBiologicalParent`](https://github.com/semanticarts/gist/issues/1217)
-  * [Issue #1208: Broaden `OrderedCollection`(https://github.com/semanticarts/gist/issues/1208)
+  * [Issue #1208: Broaden `OrderedCollection`](https://github.com/semanticarts/gist/issues/1208)
   * [Issue #999: SHACL check for `domainIncludes` and `rangeIncludes`](https://github.com/semanticarts/gist/issues/999)
 
 

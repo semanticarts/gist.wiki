@@ -7,6 +7,7 @@
 	* gist `14.1.0` release (Steven and Brett)
 		* All PRs to be merged by EOD April 14
 		* Release following shortly thereafter
+		* Note change in PR process: PRs will not be added to release projects and will not be assigned. This will be reflected in the documentation in the upcoming release.
 * Triage of gist [15.0.0](https://github.com/orgs/semanticarts/projects/95/views/1) issues:  
   * [Issue #1217: Definition of `hasBiologicalParent`](https://github.com/semanticarts/gist/issues/1217)
   * [Issue #1407: Definition of `gist:uses`](https://github.com/semanticarts/gist/issues/1407) 

@@ -7,7 +7,6 @@
 * [Daniel Hadad](https://github.com/DanielHadad)
 * [David Baker](https://github.com/dbsemantic)
 * [Dave McComb](https://github.com/mkumba)
-* [David Wallace](https://github.com/dwallace-SA)
 * [Doug Beeson](https://github.com/turingtest37)
 * [Dylan Abney](https://github.com/dylan-sa)
 * [Irina Filitovich](https://github.com/irinafilitovich)

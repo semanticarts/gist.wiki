@@ -36,7 +36,7 @@ Refer to comment threads on issues for discussion points and conclusions.
 * [Issue #1475 and subclasses: Provide formal definitions for a number of non-top-level classes so that an instance can be inferred into the class](https://github.com/semanticarts/gist/issues/1475)
 * [Issue #1476: Taxonomy of properties](https://github.com/semanticarts/gist/issues/1476)
 * [Issue #1474: `Aspect` needs a parent](https://github.com/semanticarts/gist/issues/1474)
-
+* [Issue #1471: Make `Person` a direct subclass of `owl:Thing`](https://github.com/semanticarts/gist/issues/1471)
   
 # Action Items  
 

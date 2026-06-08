@@ -17,7 +17,6 @@
 * [Michael Uschold](https://github.com/uscholdm)
 * [Phil Blackwood](https://github.com/philblackwood)
 * [Rebecca Younes](https://github.com/rjyounes)
-* [Ryan Hohimer](https://github.com/rhohimer) 
 * [Scott Looney](https://github.com/wslooney)
 * [Steven Chalem](https://github.com/stevenchalem)
 * [Will Mandel](https://github.com/willmandel)

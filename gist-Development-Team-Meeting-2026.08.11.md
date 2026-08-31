@@ -24,5 +24,5 @@ None.
 # Next Meeting  
   
 
-**Monday, August 124, 2026, 9:00am MT**    
+**Monday, August 31, 2026, 9:00am MT**    
   

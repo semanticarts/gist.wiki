@@ -17,10 +17,11 @@
 
 Refer to comment threads on issues for discussion points and conclusions.
 
+* [Issue #1500: Implement workflow model in gist](https://github.com/semanticarts/gist/issues/1500)
 
   
 # Action Items  
-
+None.
 
 
 # Next Meeting  

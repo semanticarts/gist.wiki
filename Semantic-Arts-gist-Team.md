@@ -1,6 +1,5 @@
 * [Brett Heffelfinger](https://github.com/brett-heffelfinger)
 * [Boris Pelakh](https://github.com/sa-bpelakh)
-* [Cheryl Dunn](https://github.com/sa-cheryld)
 * [Colton Glasgow](https://github.com/coltonglasgow)
 * [Dalia Dahleh](https://github.com/daliadahleh)
 * [Dan Carey](https://github.com/DanCarey404)

@@ -30,4 +30,6 @@ Refer to comment threads on issues for discussion points and conclusions.
   
 
 **Monday, October 26, 2026, 9:00am MT**    
+
+Note: October 12 meeting is cancelled. Use that time to work on issues and PR reviews!
   

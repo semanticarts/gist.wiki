@@ -3,7 +3,9 @@
 # Agenda   
 
 * **Action items from previous meeting:**
- None.
+ 
+None.
+
 * **Discussion topics:**
     * Release date - Brett will have a better Idea of a date at the end of October.  
     * Triage [open issues](https://github.com/orgs/semanticarts/projects/95/views/1):
@@ -24,6 +26,7 @@ Refer to comment threads on issues for discussion points and conclusions.
   
 # Action Items  
 
+None.
 
 
 # Next Meeting  

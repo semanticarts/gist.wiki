@@ -19,3 +19,4 @@
 * [Scott Looney](https://github.com/wslooney)
 * [Steven Chalem](https://github.com/stevenchalem)
 * [Will Mandel](https://github.com/willmandel)
+* [Todd DeSantis](https://github.com/todd-desantis-sa)

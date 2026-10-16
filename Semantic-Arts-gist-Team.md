@@ -11,7 +11,6 @@
 * [Jamie Gulden](https://github.com/Jamie-SA)
 * [Jeff Prucher](https://github.com/jeffpruchersa)
 * [Jess Singer](https://github.com/JessSing)
-* [Kate Studzinski](https://github.com/kstudzin)
 * [Mark Wallace](https://github.com/marksem)
 * [Michael Uschold](https://github.com/uscholdm)
 * [Phil Blackwood](https://github.com/philblackwood)

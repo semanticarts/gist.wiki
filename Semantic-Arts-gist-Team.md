@@ -6,7 +6,6 @@
 * [Daniel Hadad](https://github.com/DanielHadad)
 * [Dave McComb](https://github.com/mkumba)
 * [Doug Beeson](https://github.com/turingtest37)
-* [Dylan Abney](https://github.com/dylan-sa)
 * [Irina Filitovich](https://github.com/irinafilitovich)
 * [Jamie Gulden](https://github.com/Jamie-SA)
 * [Jeff Prucher](https://github.com/jeffpruchersa)
